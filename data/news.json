@@ -1,6 +1,300 @@
 {
-  "updatedAt": "2026-12-19T21:13:12.827Z",
+  "updatedAt": "2026-12-20T04:52:40.518Z",
   "posts": [
+    {
+      "id": "cb2c50846d20b331",
+      "slug": "openai-tuyen-bo-bang-chung-ve-phong-oan-xep-hang-birch-va-swinnerton-dyer-cb2c50",
+      "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+      "titleVi": "OpenAI tuyên bố bằng chứng về phỏng đoán xếp hạng Birch và Swinnerton-Dyer",
+      "summary": "The preprint addresses the $1 million Millennium Prize problem, but OpenAI’s release does not document a successful run of its proof checks.",
+      "summaryVi": "Bản in trước giải quyết vấn đề Giải thưởng Thiên niên kỷ trị giá 1 triệu đô la, nhưng bản phát hành của OpenAI không ghi lại quá trình kiểm tra bằng chứng thành công.",
+      "content": "The preprint addresses the $1 million Millennium Prize problem, but OpenAI’s release does not document a successful run of its proof checks.",
+      "contentVi": "Bản in trước giải quyết vấn đề Giải thưởng Thiên niên kỷ trị giá 1 triệu đô la, nhưng bản phát hành của OpenAI không ghi lại quá trình kiểm tra bằng chứng thành công.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
+      "publishedAt": "2026-12-20T01:54:11.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/97d3144f21b8f76a131a654634b9ebcd36f249f6-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/openai-tuyen-bo-bang-chung-ve-phong-oan-xep-hang-birch-va-swinnerton-dyer-cb2c50-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/97d3144f21b8f76a131a654634b9ebcd36f249f6-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 695.0180349722223
+    },
+    {
+      "id": "f264c4ddcf506f0d",
+      "slug": "bai-viet-openai-tuyen-bo-bang-chung-ve-van-e-giai-thuong-thien-nien-ky-f264c4",
+      "title": "OpenAI Posts Claimed Proof of a Millennium Prize Problem",
+      "titleVi": "Bài viết OpenAI tuyên bố bằng chứng về vấn đề giải thưởng thiên niên kỷ",
+      "summary": "The AI lab released a manuscript and Lean code for the Birch and Swinnerton-Dyer rank conjecture. GitHub listed no proof check for the three commits examined.",
+      "summaryVi": "Phòng thí nghiệm AI đã phát hành một bản thảo và mã Lean cho phỏng đoán xếp hạng Birch và Swinnerton-Dyer. GitHub liệt kê không có bằng chứng kiểm tra nào cho ba cam kết được kiểm tra.",
+      "content": "The AI lab released a manuscript and Lean code for the Birch and Swinnerton-Dyer rank conjecture. GitHub listed no proof check for the three commits examined.",
+      "contentVi": "Phòng thí nghiệm AI đã phát hành một bản thảo và mã Lean cho phỏng đoán xếp hạng Birch và Swinnerton-Dyer. GitHub liệt kê không có bằng chứng kiểm tra nào cho ba cam kết được kiểm tra.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-a-millennium-prize-problem",
+      "publishedAt": "2026-12-20T01:48:21.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/9c91d1d0d59802e4bbff89992a24302c544a965a-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/bai-viet-openai-tuyen-bo-bang-chung-ve-van-e-giai-thuong-thien-nien-ky-f264c4-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/9c91d1d0d59802e4bbff89992a24302c544a965a-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 694.03145575
+    },
+    {
+      "id": "4567968ae92891ca",
+      "slug": "du-thao-zcash-thiet-lap-viec-ong-bang-khan-cap-cho-cac-be-uoc-bao-ve-456796",
+      "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools",
+      "titleVi": "Dự thảo Zcash thiết lập việc đóng băng khẩn cấp cho các bể được bảo vệ",
+      "summary": "The draft would block deposits, withdrawals and transfers in a frozen pool. No activation block has been set, and the proposal leaves open who could sign a freeze announcement.",
+      "summaryVi": "Dự thảo sẽ chặn việc gửi tiền, rút ​​tiền và chuyển khoản trong một nhóm bị đóng băng. Không có khối kích hoạt nào được đặt và đề xuất vẫn để ngỏ ai có thể ký thông báo đóng băng.",
+      "content": "The draft would block deposits, withdrawals and transfers in a frozen pool. No activation block has been set, and the proposal leaves open who could sign a freeze announcement.",
+      "contentVi": "Dự thảo sẽ chặn việc gửi tiền, rút ​​tiền và chuyển khoản trong một nhóm bị đóng băng. Không có khối kích hoạt nào được đặt và đề xuất vẫn để ngỏ ai có thể ký thông báo đóng băng.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools",
+      "publishedAt": "2026-12-20T01:38:57.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/00cfb0e348fb41cbcc36453c5441cc705f422d6a-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/du-thao-zcash-thiet-lap-viec-ong-bang-khan-cap-cho-cac-be-uoc-bao-ve-456796-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/00cfb0e348fb41cbcc36453c5441cc705f422d6a-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 692.442720138889
+    },
+    {
+      "id": "75615578b339011b",
+      "slug": "anthropic-ngan-chan-nghien-cuu-ao-tao-truoc-ve-opus-tiep-theo-756155",
+      "title": "Anthropic to Block Pretraining Research on Next Opus",
+      "titleVi": "Anthropic ngăn chặn nghiên cứu đào tạo trước về Opus tiếp theo",
+      "summary": "The blocks will apply by default even to work on small language models. Claude’s apps will switch flagged requests to an older model, while API developers can opt in to that fallback.",
+      "summaryVi": "Các khối sẽ được áp dụng theo mặc định ngay cả khi hoạt động trên các mô hình ngôn ngữ nhỏ. Các ứng dụng của Claude sẽ chuyển các yêu cầu được gắn cờ sang mô hình cũ hơn, trong khi các nhà phát triển API có thể chọn tham gia dự phòng đó.",
+      "content": "The blocks will apply by default even to work on small language models. Claude’s apps will switch flagged requests to an older model, while API developers can opt in to that fallback.",
+      "contentVi": "Các khối sẽ được áp dụng theo mặc định ngay cả khi hoạt động trên các mô hình ngôn ngữ nhỏ. Các ứng dụng của Claude sẽ chuyển các yêu cầu được gắn cờ sang mô hình cũ hơn, trong khi các nhà phát triển API có thể chọn tham gia dự phòng đó.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/frontier/ai/anthropic-to-block-pretraining-research-on-next-opus",
+      "publishedAt": "2026-12-20T01:13:49.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/1e6545c5b185a85f445bae917b214bdce0cd643f-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/anthropic-ngan-chan-nghien-cuu-ao-tao-truoc-ve-opus-tiep-theo-756155-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/1e6545c5b185a85f445bae917b214bdce0cd643f-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 688.2045525277778
+    },
+    {
+      "id": "5bff23f9c203bcbd",
+      "slug": "hashstone-thach-thuc-waystone-trong-viec-lua-chon-vi-bitcoin-5bff23",
+      "title": "Hashstone Challenges Waystone on Bitcoin Wallet Choice",
+      "titleVi": "Hashstone thách thức Waystone trong việc lựa chọn ví Bitcoin",
+      "summary": "The early soft-fork proposal adds P-521 to Hashcover while letting wallets use Schnorr signatures over Bitcoin’s existing curve for everyday spending and set up a separate backup.",
+      "summaryVi": "Đề xuất soft-fork ban đầu bổ sung P-521 vào Hashcover trong khi cho phép ví sử dụng chữ ký Schnorr trên đường cong hiện có của Bitcoin cho chi tiêu hàng ngày và thiết lập một bản sao lưu riêng.",
+      "content": "The early soft-fork proposal adds P-521 to Hashcover while letting wallets use Schnorr signatures over Bitcoin’s existing curve for everyday spending and set up a separate backup.",
+      "contentVi": "Đề xuất soft-fork ban đầu bổ sung P-521 vào Hashcover trong khi cho phép ví sử dụng chữ ký Schnorr trên đường cong hiện có của Bitcoin cho chi tiêu hàng ngày và thiết lập một bản sao lưu riêng.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
+      "publishedAt": "2026-12-20T00:48:29.000Z",
+      "coins": [
+        "BTC"
+      ],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/0a24ea9e701e81aa8e8a89ddee5358fde2deddc7-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/hashstone-thach-thuc-waystone-trong-viec-lua-chon-vi-bitcoin-5bff23-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/0a24ea9e701e81aa8e8a89ddee5358fde2deddc7-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 683.9329763611111
+    },
+    {
+      "id": "9399662c7e8c3cbb",
+      "slug": "evaa-ong-bang-tat-ca-cac-nhom-cho-vay-sau-khi-khai-thac-khoang-1-21-trieu-o-la-939966",
+      "title": "EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit",
+      "titleVi": "EVAA đóng băng tất cả các nhóm cho vay sau khi khai thác khoảng 1,21 triệu đô la",
+      "summary": "The TON lending protocol says all pool operations remain paused and warns that displayed tsTON balances may be inaccurate.",
+      "summaryVi": "Giao thức cho vay TON cho biết tất cả các hoạt động của nhóm vẫn bị tạm dừng và cảnh báo rằng số dư tsTON được hiển thị có thể không chính xác.",
+      "content": "The TON lending protocol says all pool operations remain paused and warns that displayed tsTON balances may be inaccurate.",
+      "contentVi": "Giao thức cho vay TON cho biết tất cả các hoạt động của nhóm vẫn bị tạm dừng và cảnh báo rằng số dư tsTON được hiển thị có thể không chính xác.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit",
+      "publishedAt": "2026-12-20T00:42:43.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/341536dc9acdab48bd0859a38623370cabdd727d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/evaa-ong-bang-tat-ca-cac-nhom-cho-vay-sau-khi-khai-thac-khoang-1-21-trieu-o-la-939966-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/341536dc9acdab48bd0859a38623370cabdd727d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 682.9570358055555
+    },
+    {
+      "id": "a353d956cbe31c73",
+      "slug": "velo-tam-dung-ket-noi-voi-oi-tac-sau-khi-chuyen-tien-trai-phep-a353d9",
+      "title": "Velo Halts Bridge With Partner After Unauthorized Transfers",
+      "titleVi": "Velo tạm dừng kết nối với đối tác sau khi chuyển tiền trái phép",
+      "summary": "Velo Labs says 829.2 million VELO moved from a partner’s Stellar account. It’s checking whether reserves cover tokens already bridged to other chains.",
+      "summaryVi": "Velo Labs cho biết 829,2 triệu VELO đã được chuyển từ tài khoản Stellar của đối tác. Nó đang kiểm tra xem liệu dự trữ có bao gồm các token đã được kết nối với các chuỗi khác hay không.",
+      "content": "Velo Labs says 829.2 million VELO moved from a partner’s Stellar account. It’s checking whether reserves cover tokens already bridged to other chains.",
+      "contentVi": "Velo Labs cho biết 829,2 triệu VELO đã được chuyển từ tài khoản Stellar của đối tác. Nó đang kiểm tra xem liệu dự trữ có bao gồm các token đã được kết nối với các chuỗi khác hay không.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/news/hacks/velo-halts-bridge-with-partner-after-unauthorized-transfers",
+      "publishedAt": "2026-12-20T00:41:18.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/53816a651901f63add13c12b346cb9c2d168c9a9-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/velo-tam-dung-ket-noi-voi-oi-tac-sau-khi-chuyen-tien-trai-phep-a353d9-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/53816a651901f63add13c12b346cb9c2d168c9a9-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 682.7102226666667
+    },
+    {
+      "id": "bef204a84b43769b",
+      "slug": "solana-mo-testnet-cong-khai-cho-viec-ky-ket-sau-luong-tu-bef204",
+      "title": "Solana Opens Public Testnet for Post-Quantum Signing",
+      "titleVi": "Solana mở Testnet công khai cho việc ký kết sau lượng tử",
+      "summary": "Developers can try mixed signatures and 8 KB transactions on Edgenet. Native post-quantum signing on mainnet is still a February 2027 target.",
+      "summaryVi": "Các nhà phát triển có thể thử chữ ký hỗn hợp và giao dịch 8 KB trên Edgenet. Ký kết hậu lượng tử gốc trên mạng chính vẫn là mục tiêu vào tháng 2 năm 2027.",
+      "content": "Developers can try mixed signatures and 8 KB transactions on Edgenet. Native post-quantum signing on mainnet is still a February 2027 target.",
+      "contentVi": "Các nhà phát triển có thể thử chữ ký hỗn hợp và giao dịch 8 KB trên Edgenet. Ký kết hậu lượng tử gốc trên mạng chính vẫn là mục tiêu vào tháng 2 năm 2027.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing",
+      "publishedAt": "2026-12-20T00:39:45.000Z",
+      "coins": [
+        "SOL"
+      ],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/d7ff8c8b0baf8ea0eeae13eedb8088c214f52f0f-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/solana-mo-testnet-cong-khai-cho-viec-ky-ket-sau-luong-tu-bef204-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/d7ff8c8b0baf8ea0eeae13eedb8088c214f52f0f-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 682.4422865
+    },
+    {
+      "id": "1f15ed72ed1bddae",
+      "slug": "raiffeisen-thu-nghiem-usdc-cho-thanh-toan-xuyen-bien-gioi-cua-doanh-nghiep-1f15ed",
+      "title": "Raiffeisen Tests USDC for Corporate Cross-Border Payments",
+      "titleVi": "Raiffeisen thử nghiệm USDC cho thanh toán xuyên biên giới của doanh nghiệp",
+      "summary": "In a live pilot with Infobip, the bank sent US dollar-denominated payments from Austria to Canada and Poland, where recipients were paid in local currency.",
+      "summaryVi": "Trong một cuộc thử nghiệm trực tiếp với Infobip, ngân hàng đã gửi các khoản thanh toán bằng đô la Mỹ từ Áo đến Canada và Ba Lan, nơi người nhận được thanh toán bằng nội tệ.",
+      "content": "In a live pilot with Infobip, the bank sent US dollar-denominated payments from Austria to Canada and Poland, where recipients were paid in local currency.",
+      "contentVi": "Trong một cuộc thử nghiệm trực tiếp với Infobip, ngân hàng đã gửi các khoản thanh toán bằng đô la Mỹ từ Áo đến Canada và Ba Lan, nơi người nhận được thanh toán bằng nội tệ.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/converge/tradfi-and-fintech/raiffeisen-tests-usdc-for-corporate-cross-border-payments",
+      "publishedAt": "2026-12-20T00:32:10.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/d1a3f519ceacf3710d48c4ab2d5a18b016542544-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/raiffeisen-thu-nghiem-usdc-cho-thanh-toan-xuyen-bien-gioi-cua-doanh-nghiep-1f15ed-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/d1a3f519ceacf3710d48c4ab2d5a18b016542544-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 681.15900575
+    },
+    {
+      "id": "3daf8039f5ae30e4",
+      "slug": "giam-oc-faa-thuc-ay-ai-chi-ao-cac-chuyen-bay-tam-cao-nyt-3daf80",
+      "title": "FAA Chief Pushes for AI to Direct High-Altitude Flights: NYT",
+      "titleVi": "Giám đốc FAA thúc đẩy AI chỉ đạo các chuyến bay tầm cao: NYT",
+      "summary": "The effort has no clear rollout date. The FAA’s existing AI tool suggests routes, but people decide whether to use them.",
+      "summaryVi": "Nỗ lực này không có ngày triển khai rõ ràng. Công cụ AI hiện có của FAA gợi ý các tuyến đường nhưng mọi người mới quyết định có nên sử dụng chúng hay không.",
+      "content": "The effort has no clear rollout date. The FAA’s existing AI tool suggests routes, but people decide whether to use them.",
+      "contentVi": "Nỗ lực này không có ngày triển khai rõ ràng. Công cụ AI hiện có của FAA gợi ý các tuyến đường nhưng mọi người mới quyết định có nên sử dụng chúng hay không.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/frontier/ai/faa-chief-pushes-for-ai-to-direct-high-altitude-flights-nyt",
+      "publishedAt": "2026-12-20T00:26:54.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/efa22a76559683cbdb0fad250f1b8e5cd8756915-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/giam-oc-faa-thuc-ay-ai-chi-ao-cac-chuyen-bay-tam-cao-nyt-3daf80-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/efa22a76559683cbdb0fad250f1b8e5cd8756915-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 680.2673244444444
+    },
+    {
+      "id": "fd9596e6d5164f3a",
+      "slug": "meta-phat-hanh-muse-glimmer-1-5-cho-ma-hoa-ai-cuc-bo-fd9596",
+      "title": "Meta Releases Muse Glimmer 1.5 for Local AI Coding",
+      "titleVi": "Meta phát hành Muse Glimmer 1.5 cho mã hóa AI cục bộ",
+      "summary": "The 30-billion-parameter model adds video input and a roughly 1-million-token context window. Fitting that window on consumer hardware depends on how the model is run.",
+      "summaryVi": "Mô hình 30 tỷ tham số bổ sung đầu vào video và cửa sổ ngữ cảnh khoảng 1 triệu mã thông báo. Việc lắp cửa sổ đó vào phần cứng của người tiêu dùng phụ thuộc vào cách chạy mô hình.",
+      "content": "The 30-billion-parameter model adds video input and a roughly 1-million-token context window. Fitting that window on consumer hardware depends on how the model is run.",
+      "contentVi": "Mô hình 30 tỷ tham số bổ sung đầu vào video và cửa sổ ngữ cảnh khoảng 1 triệu mã thông báo. Việc lắp cửa sổ đó vào phần cứng của người tiêu dùng phụ thuộc vào cách chạy mô hình.",
+      "source": "The Defiant",
+      "sourceUrl": "https://thedefiant.io/frontier/ai/meta-releases-muse-glimmer-1-5-for-local-ai-coding",
+      "publishedAt": "2026-12-19T23:55:42.000Z",
+      "coins": [],
+      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/a3ce1dc683d7773477b93d19b5f4881b0cf4b0a1-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "brandCard": "/images/posts/meta-phat-hanh-muse-glimmer-1-5-cho-ma-hoa-ai-cuc-bo-fd9596-card.svg",
+      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/a3ce1dc683d7773477b93d19b5f4881b0cf4b0a1-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 675.0095814722222
+    },
+    {
+      "id": "6c1e2ee58217cd6c",
+      "slug": "ten-email-va-chi-tiet-on-hang-so-cai-canh-bao-khach-hang-ve-mot-su-co-bao-mat-kh-6c1e2e",
+      "title": "Names, Emails, and Order Details: Ledger Warns Customers of Another Security Incident",
+      "titleVi": "Tên, email và chi tiết đơn hàng: Sổ cái cảnh báo khách hàng về một sự cố bảo mật khác",
+      "summary": "Hardware wallet manufacturing giant Ledger told customers at the end of the week that some of their records were obtained by an unauthorized third party at Yotpo, the provider it uses to manage product reviews.",
+      "summaryVi": "Công ty sản xuất ví phần cứng khổng lồ Ledger đã nói với khách hàng vào cuối tuần rằng một số hồ sơ của họ đã bị bên thứ ba trái phép tại Yotpo, nhà cung cấp mà họ sử dụng để quản lý đánh giá sản phẩm, lấy được.",
+      "content": "Hardware wallet manufacturing giant Ledger told customers at the end of the week that some of their records were obtained by an unauthorized third party at Yotpo, the provider it uses to manage product reviews.\n\nThe company said its own website and systems were not affected, but the records may include order details that could help scammers pose as Ledger support.\n\nMultiple users started sharing screenshots of the email titled “Security incident at Yotpo, our product reviews provider,” on Thursday, in which Ledger claimed that the incident “affected a number of brands which use Yotpo.”\n\n“The records may include your name, email address, and order data, such as order date, ID, and product,” reads the email, which adds that the records do not “contain payment data” and that “your Ledger devices, software, and Secret Recovery Phrase are not at risk.”\n\nThe wallet maker said it suspended the Yotpo integration, changed the security credentials connecting its store to the affected partner, reviewed who has access to the account, and reported the incident to the French data protection authority.\n\nA notice published by Yotpo noted that a third party obtained unauthorized access to its data, including information related to some of its customers’ stores. The company explained that it informed customers a week prior that it had become aware of this breach, and added that outside experts had confirmed the access was contained.\n\nThe real problem for Ledger users can stem from the ability of scammers holding those records to quote a real order number, date, and product and spread additional FUD into an already struggling industry. Ledger told customers to be cautious of unsolicited messages that reference a possible purchase, their account, or their personal information, especially those asking them to click a link, scan a QR code, or share sensitive details.\n\nThe company also warned about deepfakes, saying scammers use fabricated video or audio, sometimes impersonating Ledger representatives to “pressure you into acting fast.” This wouldn’t be the first such instance. We have reported on scammers mailing fake Ledger replacements to customers before.\n\nJust last week, Ledger urged users using Taproot addresses to update their devices after funds were drained due to a potential flaw in outdated Ledger OS versions.\n\nJordan got into crypto in 2016 by trading and investing. He began writing about blockchain technology in 2017 and now serves as CryptoPotato's Assistant Editor-in-Chief. He has managed numerous crypto-related projects and is passionate about all things blockchain.\n\ntwitter telegram youtube facebook instagram tiktok\n\nSHOULD YOU BUY BITCOIN RIGHT NOW? MOST PEOPLE MISS THIS\n\nBITCOIN BOUNCES AFTER THE CRASH: WHY ALL EYES ARE ON WEDNESDAY?\n\nTHIS WEEK COULD BRING ANOTHER CRASH (TUESDAY IS CRITICAL!)\n\nEssential Privacy and Security Tools for Crypto Investors\n\nSelf-Custody Has Won the Argument, Now It Has to Work: Trust Wallet CEO (Interview)\n\nBest Exchanges to Trade Oil With Crypto in 2026: The Complete Guide\n\nStablecoins Are Becoming a Fight Over the Future of Digital Money: Interview With BitGo COO Jody Mettler\n\nOne daily email can change your crypto life. Sign-up FREE to receive the CryptoPotato newsletter.\n\nwe never send spam. Un\n\ntwitter telegram youtube facebook instagram tiktok\n\nDisclaimer Information found on CryptoPotato is those of writers quoted. It does not represent the opinions of CryptoPotato on whether to buy, sell, or hold any investments. You are advised to conduct your own research before making any investment decisions. Use provided information at your own risk. Full disclaimer",
+      "contentVi": "Công ty sản xuất ví phần cứng khổng lồ Ledger đã nói với khách hàng vào cuối tuần rằng một số hồ sơ của họ đã bị bên thứ ba trái phép tại Yotpo, nhà cung cấp mà họ sử dụng để quản lý đánh giá sản phẩm, lấy được.\n\nCông ty cho biết trang web và hệ thống của riêng họ không bị ảnh hưởng, nhưng hồ sơ có thể bao gồm các chi tiết đơn đặt hàng có thể giúp những kẻ lừa đảo giả làm hỗ trợ Sổ cái.\n\nNhiều người dùng bắt đầu chia sẻ ảnh chụp màn hình của email có tiêu đề “Sự cố bảo mật tại Yotpo, nhà cung cấp dịch vụ đánh giá sản phẩm của chúng tôi” vào thứ Năm, trong đó Ledger tuyên bố rằng sự cố “đã ảnh hưởng đến một số thương hiệu sử dụng Yotpo”.\n\n“Các hồ sơ có thể bao gồm tên, địa chỉ email và dữ liệu đơn hàng của bạn, chẳng hạn như ngày đặt hàng, ID và sản phẩm”, email đọc, đồng thời cho biết thêm rằng các hồ sơ không “chứa dữ liệu thanh toán” và “các thiết bị Sổ cái, phần mềm và Cụm từ khôi phục bí mật của bạn không gặp rủi ro”.\n\nNhà sản xuất ví cho biết họ đã đình chỉ tích hợp Yotpo, thay đổi thông tin xác thực bảo mật kết nối cửa hàng của mình với đối tác bị ảnh hưởng, xem xét ai có quyền truy cập vào tài khoản và báo cáo vụ việc với cơ quan bảo vệ dữ liệu của Pháp.\n\nMột thông báo do Yotpo công bố lưu ý rằng bên thứ ba đã có được quyền truy cập trái phép vào dữ liệu của họ, bao gồm thông tin liên quan đến một số cửa hàng của khách hàng. Công ty giải thích rằng họ đã thông báo cho khách hàng một tuần trước đó rằng họ đã biết về hành vi vi phạm này và nói thêm rằng các chuyên gia bên ngoài đã xác nhận quyền truy cập đã được ngăn chặn.\n\nVấn đề thực sự đối với người dùng Sổ cái có thể xuất phát từ khả năng những kẻ lừa đảo nắm giữ những hồ sơ đó trích dẫn số đơn đặt hàng, ngày và sản phẩm thực và truyền bá FUD bổ sung vào một ngành vốn đang gặp khó khăn. Ledger khuyên khách hàng nên thận trọng với các tin nhắn không mong muốn đề cập đến khả năng mua hàng, tài khoản hoặc thông tin cá nhân của họ, đặc biệt là những tin nhắn yêu cầu họ nhấp vào liên kết, quét mã QR hoặc chia sẻ thông tin nhạy cảm.\n\nCông ty cũng cảnh báo về deepfake, cho biết những kẻ lừa đảo sử dụng video hoặc âm thanh bịa đặt, đôi khi mạo danh đại diện của Ledger để “gây áp lực buộc bạn phải hành động nhanh chóng”. Đây không phải là trường hợp đầu tiên như vậy. Chúng tôi đã báo cáo về những kẻ lừa đảo gửi thay thế Sổ cái giả cho khách hàng trước đây.\n\nMới tuần trước, Ledger đã kêu gọi người dùng sử dụng địa chỉ Taproot cập nhật thiết bị của họ sau khi tiền bị cạn kiệt do một lỗ hổng tiềm ẩn trong các phiên bản hệ điều hành Ledger lỗi thời.\n\nJordan tham gia vào tiền điện tử vào năm 2016 bằng cách giao dịch và đầu tư. Ông bắt đầu viết về công nghệ blockchain vào năm 2017 và hiện giữ chức vụ Trợ lý Tổng biên tập của CryptoPotato. Anh ấy đã quản lý nhiều dự án liên quan đến tiền điện tử và đam mê mọi thứ về blockchain.\n\ntwitter telegram youtube facebook instagram tiktok\n\nBẠN CÓ NÊN MUA BITCOIN NGAY BÂY GIỜ KHÔNG? HẦU HẾT MỌI NGƯỜI BỎ LỠ ĐIỀU NÀY\n\nBITCOIN TRỞ LẠI SAU KHI SỰ CỐ: TẠI SAO MỌI CON MẮT ĐANG VÀO THỨ TƯ?\n\nTUẦN NÀY CÓ THỂ MANG LẠI SỰ TAI NẠN KHÁC (THỨ BA LÀ TUYỆT VỜI!)\n\nCác công cụ bảo mật và quyền riêng tư cần thiết dành cho nhà đầu tư tiền điện tử\n\nQuyền tự quản lý đã thắng trong cuộc tranh luận, giờ nó phải phát huy tác dụng: Giám đốc điều hành Ví Trust (Phỏng vấn)\n\nCác sàn giao dịch dầu tốt nhất bằng tiền điện tử vào năm 2026: Hướng dẫn đầy đủ\n\nStablecoin đang trở thành cuộc chiến vì tương lai của tiền kỹ thuật số: Phỏng vấn COO BitGo Jody MettlerMột email hàng ngày có thể thay đổi cuộc sống tiền điện tử của bạn. Đăng ký MIỄN PHÍ để nhận bản tin CryptoPotato.\n\nchúng tôi không bao giờ gửi thư rác. Un\n\ntwitter telegram youtube facebook instagram tiktok\n\nTuyên bố miễn trừ trách nhiệm Thông tin tìm thấy trên CryptoPotato là thông tin của các tác giả được trích dẫn. Nó không đại diện cho quan điểm của CryptoPotato về việc nên mua, bán hay nắm giữ bất kỳ khoản đầu tư nào. Bạn nên tiến hành nghiên cứu của riêng mình trước khi đưa ra bất kỳ quyết định đầu tư nào. Sử dụng thông tin được cung cấp có nguy cơ của riêng bạn. Tuyên bố từ chối trách nhiệm đầy đủ",
+      "source": "CryptoPotato",
+      "sourceUrl": "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/",
+      "publishedAt": "2026-12-19T22:48:12.000Z",
+      "coins": [
+        "BTC"
+      ],
+      "featuredImage": "https://cryptopotato.com/wp-content/uploads/2023/06/ledger_cover.jpg",
+      "brandCard": "/images/posts/ten-email-va-chi-tiet-on-hang-so-cai-canh-bao-khach-hang-ve-mot-su-co-bao-mat-kh-6c1e2e-card.svg",
+      "coverRemote": "https://cryptopotato.com/wp-content/uploads/2023/06/ledger_cover.jpg",
+      "imageSource": "og",
+      "tags": [
+        "moi",
+        "hot"
+      ],
+      "lang": "en",
+      "score": 663.7144765277778
+    },
     {
       "id": "b9613c51bfc96bc3",
       "slug": "bao-cao-trom-cap-tien-ien-tu-at-muc-cao-ky-luc-khi-trieu-tien-thu-ve-8-ty-usd-b9613c",
@@ -26202,320 +26496,6 @@
       ],
       "lang": "en",
       "score": 659.0897706944444
-    },
-    {
-      "id": "2e46236fb30426d2",
-      "slug": "house-cong-bo-loi-khai-cua-nvidia-chip-duoi-dang-phieu-nop-ho-so-2e4623",
-      "title": "House Releases Nvidia Chip Testimony as Filing Slips",
-      "titleVi": "House công bố lời khai của Nvidia Chip dưới dạng phiếu nộp hồ sơ",
-      "summary": "Nvidia cited weaknesses in its financial reporting controls and said it aims to file its quarterly report within a five-day extension.",
-      "summaryVi": "Nvidia đã trích dẫn những điểm yếu trong việc kiểm soát báo cáo tài chính của mình và cho biết họ đặt mục tiêu nộp báo cáo hàng quý trong vòng 5 ngày gia hạn.",
-      "content": "Nvidia cited weaknesses in its financial reporting controls and said it aims to file its quarterly report within a five-day extension.",
-      "contentVi": "Nvidia đã trích dẫn những điểm yếu trong việc kiểm soát báo cáo tài chính của mình và cho biết họ đặt mục tiêu nộp báo cáo hàng quý trong vòng 5 ngày gia hạn.",
-      "source": "The Defiant",
-      "sourceUrl": "https://thedefiant.io/frontier/ai/house-releases-nvidia-chip-testimony-as-filing-slips",
-      "publishedAt": "2026-12-05T01:03:29.000Z",
-      "coins": [],
-      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/2d7ad029592f204fcbdda8bbd074a397d6d734ff-2048x1152.webp?fm=webp&q=85",
-      "brandCard": "/images/posts/house-cong-bo-loi-khai-cua-nvidia-chip-duoi-dang-phieu-nop-ho-so-2e4623-card.svg",
-      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/2d7ad029592f204fcbdda8bbd074a397d6d734ff-2048x1152.webp?fm=webp&q=85",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 658.5742694999999
-    },
-    {
-      "id": "bc053125b61566a5",
-      "slug": "xrp-chi-con-2-2-nua-la-co-the-kich-hoat-lenh-goi-ky-quy-oi-voi-khoan-vay-41-6-tr-bc0531",
-      "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
-      "titleVi": "XRP chỉ còn 2,2% nữa là có thể kích hoạt lệnh gọi ký quỹ đối với khoản vay 41,6 triệu USD của Maple Finance",
-      "summary": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan Maple’s $96.6 million in XRP-backed loans now mature in May 2027, with a 2.2% XRP decline enough to trigger the first margin call.",
-      "summaryVi": "XRP chỉ còn 2,2% nữa là có thể kích hoạt lệnh gọi ký quỹ đối với khoản vay 41,6 triệu USD của Maple Finance Khoản vay trị giá 96,6 triệu đô la của Maple được hỗ trợ bằng XRP hiện sẽ đáo hạn vào tháng 5 năm 2027, với mức giảm XRP 2,2% đủ để kích hoạt lệnh gọi ký quỹ đầu tiên.",
-      "content": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan\n\nMaple’s $96.6 million in XRP-backed loans now mature in May 2027, with a 2.2% XRP decline enough to trigger the first margin call.\n\nBy Liam 'Akiba' Wright Editor-in-Chief &bull; CryptoSlate\n\n01 Maple lists May 8, 2027, maturities for two loans secured by XRP with 96.6 million USDC outstanding. 02 At Dec. 4 marks and fixed balances, XRP declines of 2.2% and 3.9% would reach the reported margin-call threshold. 03 Adding XRP or repaying USDC improves coverage, while Maple can sell collateral if a call goes uncured. Make CryptoSlate preferred on Share\n\nMaple Finance now lists May 8, 2027, maturities for two loans backed by XRP with 96.6 million USDC outstanding.\n\nThe first was originally due Dec. 4. At the collateral values Maple displayed that day, a further 2.2% decline in XRP would take the 41.6 million USDC loan to its reported margin-call threshold if its principal and pledged XRP stayed fixed. The 55 million USDC loan had about 3.9% of room.\n\nThe loans sit in syrupUSDC, a Maple lending pool. LlamaRisk’s Nov. 26 assessment identified the two original deadlines as Dec. 4 for the 41.6 million USDC loan and Dec. 12 for the 55 million USDC loan.\n\nLlamaRisk had already reported the extension by the time the original first deadline arrived. Both Ethereum loan contracts use Maple’s open-term implementation, and LlamaRisk reports one-day call notices and 31-day payment intervals.\n\nOn Dec. 4, Maple’s dashboard showed $56.7 million of XRP collateral against the smaller loan and $76.3 million against the larger one.\n\nDividing principal by collateral value puts their implied loan-to-value ratios at 73.4% and 72%, respectively. LlamaRisk put the margin-call level for both loans at 75% and the liquidation level at 83%.\n\nFor the smaller loan, $41.6 million becomes 75% of the collateral when the collateral is worth roughly $55.5 million, about 2.2% below the displayed mark. For the larger loan, the equivalent collateral value is $73.3 million, about 3.9% below its mark.\n\nAt fixed balances, reaching the 83% level would take declines of about 11.6% and 13.2%, respectively. LlamaRisk’s Nov. 26 assessment had put the margin-call buffers at 14.9% to 16.4%.\n\nA change in the amount pledged, a paydown, or a difference between the public mark and Maple’s monitoring price can change how close the borrower is to a call.\n\nWhere Maple’s XRP loans hit their thresholds\n\nMaple’s dashboard marks and the loan-to-value thresholds reported by LlamaRisk.\n\nWhere Maple’s XRP loans hit their thresholds At fixed balances, an additional XRP decline of 2.2% or 3.9% would reach the margin-call level for the 41.61 million or 55 million USDC loan, respectively. Declines of 11.6% or 13.2% would reach the liquidation level. Further XRP decline from Maple’s marks Dec. 4, 2026 · 13:07 UTC 41.61 million USDC 2.2% 11.6% 55 million USDC 3.9% 13.2% 0% 7% 14% Margin call at 75% LTV Liquidation level at 83% LTV Estimates assume fixed principal and pledged XRP. Where Maple’s XRP loans hit their thresholds At fixed balances, an additional XRP decline of 2.2% or 3.9% would reach the margin-call level for the 41.61 million or 55 million USDC loan, respectively. Declines of 11.6% or 13.2% would reach the liquidation level. Further XRP decline from Maple’s marks Dec. 4, 2026 · 13:07 UTC 41.61 million USDC 2.2% 11.6% 55 million USDC 3.9% 13.2% 0% 7% 14% Margin call at 75% LTV Liquidation level at 83% LTV Estimates assume fixed principal and pledged XRP.\n\nThe smaller loan had about 2.2% of additional XRP downside to its margin-call threshold, compared with about 3.9% for the larger loan.\n\nThe calculation treats USDC principal as USD-equivalent. Public dashboard estimates cannot establish a notice or a sale.\n\nMaple’s syrupUSDC transparency dashboard LlamaRisk’s Nov. 26 assessment Maple’s margin-call and liquidation policy Supporting facts\n\nMaple's Dec. 4 dashboard shows two native XRP-backed loans in syrupUSDC, for 41.61 million and 55 million USDC, both maturing May 8, 2027. Together they account for 96.61 million USDC of principal. [1] [2] Maple displayed collateral worth $56.72 million against 41.61 million USDC principal and $76.34 million against 55 million USDC principal when viewed at about 13:07 UTC on Dec. 4. [1] LlamaRisk reported the two loans have a 75% loan-to-value margin-call threshold and an 83% liquidation threshold. Individual margin-call records are private, so public ratios cannot establish whether Maple has sent a notice. [2] [3] The Dec. 4 Maple marks imply about 73.4% principal-to-collateral value on the smaller loan and 72.0% on the larger one. At fixed principal and pledged XRP, the collateral price would need to fall about 2.2% and 3.9%, respectively, to reach 75% LTV. [1] [2] On the same fixed-balance assumptions and Maple marks, reaching LlamaRisk's 83% liquidation LTV would take price declines of roughly 11.6% and 13.2% for the smaller and larger loans, respectively. [1] [2] Method\n\nFor each trigger, divide USDC principal by the USD collateral mark multiplied by the reported LTV threshold, subtract the result from one, and express it as a percentage. Figures are rounded to one decimal place.\n\nThe calculation treats USDC principal as USD-equivalent. Public dashboard estimates cannot establish a notice or a sale.\n\nWhat changes to XRP if the borrower has to act\n\nThe XRPScan account balance agreed with Maple’s 163.27 million XRP disclosure . As of the Dec. 4 check, XRPScan’s transaction history showed no movement after Nov. 20.\n\nI’m interested in… Crypto News The Catalyst · Daily Prediction Markets The Oracle · 2x weekly Products & Services The Shortlist · Weekly Email address \n\nIf confirmation is required, we’ll email you a link for each newsletter you choose. Free newsletters. Un\n\nIn its Nov. 26 assessment, LlamaRisk reported that the borrower added 2.5 million XRP on Nov. 20.\n\nRelated Reading Bitquery counted 400 fewer BTC in Maple’s disclosed wallets than Maple reported\n\nOn Ethereum, both loans’ most recent listed payments were on Nov. 27. The decoded 41.6 million USDC and 55 million USDC loan payments showed zero principal repaid.\n\nMaple’s lender guide says it notifies the borrower at the margin-call level and gives it 24 hours to restore the initial collateral level.\n\nThe borrower guide describes two ways to lower the loan-to-value ratio: posting more XRP raises the value securing the debt, while repaying part of the loan in USDC reduces the debt against the same collateral.\n\nThe borrower can use XRP it already holds, so a transfer into custody alone gives holders little information about market buying.\n\nMaple can sell collateral if the borrower fails to restore coverage by the cure deadline, and also has the right to sell when loan-to-value hits the liquidation threshold, even if the 24-hour window is still running.\n\nMaple says it prefers over-the-counter desks and can turn to exchanges if needed. Any effect on XRP trading would depend on the amount sold, the venue and available liquidity.\n\nArticle context Mentioned in this article\n\nRelated Asset XRP #6 XRP &middot; $0.75 24-hour change: down 10.99% Loading price history… Retry price chart 24H Down 10.99% 7D Down 20.92% 30D Down 43.06% Related Asset USDC USDC · Stablecoin Posted in Featured Trading DeFi XRP Lending\n\nLiam 'Akiba' Wright Editor-in-Chief • CryptoSlate Also known as \"Akiba,\" Liam Wright is a reporter, podcast producer, and Editor-in-Chief at CryptoSlate. He believes that decentralized technology has the potential to make…\n\nGino Matos Reporter • CryptoSlate Gino Matos is a law school graduate and a seasoned journalist with six years of experience in the crypto industry. His expertise primarily focuses on the Brazilian blockchain…\n\nQuantum XRP falls to $0.85 as RippleX engineering chief calls for faster quantum defenses",
-      "contentVi": "XRP chỉ còn 2,2% nữa là có thể kích hoạt lệnh gọi ký quỹ đối với khoản vay 41,6 triệu USD của Maple Finance\n\nKhoản vay trị giá 96,6 triệu đô la của Maple được hỗ trợ bằng XRP hiện sẽ đáo hạn vào tháng 5 năm 2027, với mức giảm XRP 2,2% đủ để kích hoạt lệnh gọi ký quỹ đầu tiên.\n\nBởi Liam 'Akiba' Wright Tổng biên tập • CryptoSlate\n\n01 Maple liệt kê ngày 8 tháng 5 năm 2027, kỳ hạn của hai khoản vay được bảo đảm bằng XRP với số dư 96,6 triệu USDC. 02 Vào ngày 4 tháng 12 và số dư cố định, XRP giảm 2,2% và 3,9% sẽ đạt đến ngưỡng gọi ký quỹ được báo cáo. 03 Việc thêm XRP hoặc hoàn trả USDC sẽ cải thiện phạm vi bảo hiểm, trong khi Maple có thể bán tài sản thế chấp nếu lệnh gọi không được xử lý. Đặt CryptoSlate được ưu tiên trên Chia sẻ\n\nMaple Finance hiện niêm yết ngày đáo hạn vào ngày 8 tháng 5 năm 2027 cho hai khoản vay được hỗ trợ bởi XRP với số dư 96,6 triệu USDC.\n\nKhoản đầu tiên ban đầu đáo hạn vào ngày 4 tháng 12. Với giá trị tài sản thế chấp mà Maple hiển thị vào ngày hôm đó, việc XRP giảm thêm 2,2% sẽ khiến khoản vay 41,6 triệu USDC đến ngưỡng gọi ký quỹ được báo cáo nếu tiền gốc và XRP thế chấp của nó không thay đổi. Khoản vay 55 triệu USDC có khoảng 3,9% dư nợ.\n\nCác khoản vay nằm trong siroUSDC, một nhóm cho vay của Maple. Đánh giá ngày 26 tháng 11 của LlamaRisk đã xác định hai thời hạn ban đầu là ngày 4 tháng 12 đối với khoản vay 41,6 triệu USDC và ngày 12 tháng 12 đối với khoản vay 55 triệu USDC.\n\nLlamaRisk đã báo cáo việc gia hạn vào thời điểm thời hạn đầu tiên ban đầu đến. Cả hai hợp đồng cho vay Ethereum đều sử dụng triển khai thời hạn mở của Maple và LlamaRisk báo cáo thông báo cuộc gọi một ngày và khoảng thời gian thanh toán 31 ngày.\n\nVào ngày 4 tháng 12, bảng điều khiển của Maple hiển thị 56,7 triệu đô la tài sản thế chấp XRP đối với khoản vay nhỏ hơn và 76,3 triệu đô la đối với khoản vay lớn hơn.\n\nChia tiền gốc cho giá trị tài sản thế chấp sẽ đặt tỷ lệ khoản vay trên giá trị ngụ ý của chúng lần lượt là 73,4% và 72%. LlamaRisk đặt mức yêu cầu ký quỹ cho cả hai khoản vay là 75% và mức thanh lý là 83%.\n\nĐối với khoản vay nhỏ hơn, 41,6 triệu USD trở thành 75% tài sản thế chấp khi tài sản thế chấp có giá trị khoảng 55,5 triệu USD, thấp hơn khoảng 2,2% so với mốc hiển thị. Đối với khoản vay lớn hơn, giá trị tài sản thế chấp tương đương là 73,3 triệu USD, thấp hơn khoảng 3,9% so với mức hiện tại.\n\nVới số dư cố định, việc đạt mức 83% sẽ có mức giảm tương ứng khoảng 11,6% và 13,2%. Đánh giá ngày 26 tháng 11 của LlamaRisk đã đặt mức đệm cho lệnh gọi ký quỹ ở mức 14,9% đến 16,4%.\n\nSự thay đổi về số tiền đã cam kết, khoản hoàn trả hoặc sự khác biệt giữa nhãn hiệu công khai và giá theo dõi của Maple có thể thay đổi mức độ gần gũi của người đi vay với cuộc gọi.\n\nNơi các khoản vay XRP của Maple đạt đến ngưỡng\n\nDấu hiệu trên bảng điều khiển của Maple và ngưỡng cho vay theo giá trị được báo cáo bởi LlamaRisk.Khi các khoản vay XRP của Maple đạt đến ngưỡng. Ở số dư cố định, mức giảm XRP bổ sung lần lượt là 2,2% hoặc 3,9% sẽ đạt đến mức yêu cầu ký quỹ tương ứng cho khoản vay 41,61 triệu hoặc 55 triệu USDC. Mức giảm 11,6% hoặc 13,2% sẽ đạt đến mức thanh lý. XRP tiếp tục sụt giảm so với nhãn hiệu của Maple vào ngày 4 tháng 12 năm 2026 · 13:07 UTC 41,61 triệu USDC 2,2% 11,6% 55 triệu USDC 3,9% 13,2% 0% 7% 14% Lệnh gọi ký quỹ ở mức 75% LTV Mức thanh lý ở mức 83% LTV Ước tính giả định tiền gốc cố định và XRP được cam kết. Khi các khoản vay XRP của Maple đạt đến ngưỡng. Ở số dư cố định, mức giảm XRP bổ sung lần lượt là 2,2% hoặc 3,9% sẽ đạt đến mức yêu cầu ký quỹ tương ứng cho khoản vay 41,61 triệu hoặc 55 triệu USDC. Mức giảm 11,6% hoặc 13,2% sẽ đạt đến mức thanh lý. XRP tiếp tục sụt giảm so với nhãn hiệu của Maple vào ngày 4 tháng 12 năm 2026 · 13:07 UTC 41,61 triệu USDC 2,2% 11,6% 55 triệu USDC 3,9% 13,2% 0% 7% 14% Lệnh gọi ký quỹ ở mức 75% LTV Mức thanh lý ở mức 83% LTV Ước tính giả định tiền gốc cố định và XRP được cam kết.\n\nKhoản vay nhỏ hơn có thêm khoảng 2,2% nhược điểm XRP so với ngưỡng gọi ký quỹ, so với khoảng 3,9% đối với khoản vay lớn hơn.\n\nViệc tính toán coi tiền gốc USDC tương đương với USD. Ước tính bảng điều khiển công khai không thể thiết lập thông báo hoặc bán hàng.\n\nXi-rô của Maple Bảng điều khiển minh bạchUSDC Đánh giá ngày 26 tháng 11 của LlamaRisk Chính sách thanh lý và gọi ký quỹ của Maple Thông tin hỗ trợ\n\nBảng điều khiển ngày 4 tháng 12 của Maple hiển thị hai khoản vay gốc được hỗ trợ bằng XRP bằng si-rôUSDC, với giá trị 41,61 triệu USDC và 55 triệu USDC, cả hai đều đáo hạn vào ngày 8 tháng 5 năm 2027. Chúng cùng nhau chiếm 96,61 triệu USDC tiền gốc. [1] [2] Maple hiển thị tài sản thế chấp trị giá 56,72 triệu USD so với 41,61 triệu USDC tiền gốc và 76,34 triệu USD so với 55 triệu USDC tiền gốc khi xem vào khoảng 13:07 UTC ngày 4 tháng 12. [1] LlamaRisk báo cáo rằng hai khoản vay này có ngưỡng gọi ký quỹ cho vay trên giá trị 75% và ngưỡng thanh lý 83%. Hồ sơ lệnh gọi ký quỹ riêng lẻ là riêng tư nên các tỷ lệ công khai không thể xác định liệu Maple có gửi thông báo hay không. [2] [3] Dấu Maple ngày 4 tháng 12 ngụ ý khoảng 73,4% giá trị gốc trên tài sản thế chấp đối với khoản vay nhỏ hơn và 72,0% đối với khoản vay lớn hơn. Với tiền gốc cố định và XRP cầm cố, giá tài sản thế chấp sẽ cần giảm lần lượt khoảng 2,2% và 3,9% để đạt 75% LTV. [1] [2] Với cùng các giả định về số dư cố định và nhãn hiệu Maple, việc đạt được LTV thanh lý 83% của LlamaRisk sẽ khiến giá giảm lần lượt khoảng 11,6% và 13,2% đối với các khoản vay nhỏ hơn và lớn hơn. [1] [2] Phương pháp\n\nĐối với mỗi lần kích hoạt, hãy chia tiền gốc USDC cho số ký quỹ USD nhân với ngưỡng LTV được báo cáo, trừ kết quả cho 1 và biểu thị dưới dạng phần trăm. Các số liệu được làm tròn đến một chữ số thập phân.\n\nViệc tính toán coi tiền gốc USDC tương đương với USD. Ước tính bảng điều khiển công khai không thể thiết lập thông báo hoặc bán hàng.\n\nĐiều gì sẽ thay đổi đối với XRP nếu người đi vay phải hành động\n\nSố dư tài khoản XRPScan đồng ý với tiết lộ 163,27 triệu XRP của Maple. Kể từ lần kiểm tra ngày 4 tháng 12, lịch sử giao dịch của XRPScan không có chuyển biến gì sau ngày 20 tháng 11.\n\nTôi quan tâm đến… Tin tức về tiền điện tử The Catalyst · Thị trường dự đoán hàng ngày The Oracle · 2x sản phẩm và dịch vụ hàng tuần Danh sách rút gọn · Địa chỉ email hàng tuầnNếu cần xác nhận, chúng tôi sẽ gửi cho bạn một liên kết qua email cho mỗi bản tin bạn chọn. Bản tin miễn phí. Un\n\nTrong đánh giá ngày 26 tháng 11, LlamaRisk báo cáo rằng người vay đã thêm 2,5 triệu XRP vào ngày 20 tháng 11.\n\nĐọc liên quan Bitquery đếm ít hơn 400 BTC trong ví được tiết lộ của Maple so với báo cáo của Maple\n\nTrên Ethereum, khoản thanh toán được liệt kê gần đây nhất của cả hai khoản vay là vào ngày 27 tháng 11. Khoản thanh toán khoản vay 41,6 triệu USDC và 55 triệu USDC được giải mã cho thấy khoản hoàn trả gốc bằng 0.\n\nHướng dẫn cho vay của Maple cho biết họ sẽ thông báo cho người vay ở mức yêu cầu ký quỹ và cho họ 24 giờ để khôi phục mức tài sản thế chấp ban đầu.\n\nHướng dẫn người đi vay mô tả hai cách để giảm tỷ lệ khoản vay trên giá trị: đăng thêm XRP sẽ làm tăng giá trị đảm bảo cho khoản nợ, trong khi hoàn trả một phần khoản vay bằng USDC sẽ giảm khoản nợ đối với cùng một tài sản thế chấp.\n\nNgười đi vay có thể sử dụng XRP mà họ đã nắm giữ, do đó, chỉ riêng việc chuyển giao quyền giám hộ sẽ cung cấp cho người nắm giữ rất ít thông tin về việc mua trên thị trường.\n\nMaple có thể bán tài sản thế chấp nếu người đi vay không khôi phục được khoản bảo hiểm trước thời hạn xử lý và cũng có quyền bán khi giá trị khoản vay chạm ngưỡng thanh lý, ngay cả khi thời hạn 24 giờ vẫn đang chạy.\n\nMaple cho biết họ thích các bàn giao dịch không cần kê đơn hơn và có thể chuyển sang trao đổi nếu cần. Mọi ảnh hưởng đến giao dịch XRP sẽ phụ thuộc vào số lượng bán, địa điểm và tính thanh khoản sẵn có.\n\nBối cảnh bài viết được đề cập trong bài viết này\n\nTài sản liên quan XRP #6 XRP · 0,75 USD Thay đổi trong 24 giờ: giảm 10,99% Đang tải lịch sử giá… Thử lại biểu đồ giá 24 giờ Giảm 10,99% 7 ngày Giảm 20,92% Giảm 30 ngày 43,06% Tài sản liên quan USDC USDC · Stablecoin Đăng trong Giao dịch nổi bật DeFi XRP Lending\n\nLiam 'Akiba' Wright Tổng biên tập • CryptoSlate Còn được gọi là \"Akiba\", Liam Wright là phóng viên, nhà sản xuất podcast và Tổng biên tập tại CryptoSlate. Ông tin rằng công nghệ phi tập trung có tiềm năng tạo ra…\n\nPhóng viên Gino Matos • CryptoSlate Gino Matos là sinh viên tốt nghiệp trường luật và là nhà báo dày dạn kinh nghiệm với sáu năm kinh nghiệm trong ngành tiền điện tử. Chuyên môn của ông chủ yếu tập trung vào blockchain Brazil…\n\nLượng tử XRP giảm xuống còn 0,85 USD khi giám đốc kỹ thuật của RippleX kêu gọi phòng thủ lượng tử nhanh hơn",
-      "source": "CryptoSlate",
-      "sourceUrl": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
-      "publishedAt": "2026-12-05T00:50:11.000Z",
-      "coins": [
-        "BTC",
-        "ETH",
-        "XRP"
-      ],
-      "featuredImage": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-margin-clearance.webp",
-      "brandCard": "/images/posts/xrp-chi-con-2-2-nua-la-co-the-kich-hoat-lenh-goi-ky-quy-oi-voi-khoan-vay-41-6-tr-bc0531-card.svg",
-      "coverRemote": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-margin-clearance.webp",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 656.5151628611111
-    },
-    {
-      "id": "82ada0b8b3c84aa7",
-      "slug": "vi-lien-ket-voi-truyen-thong-cua-trump-di-chuyen-hon-1-000-bitcoin-82ada0",
-      "title": "Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
-      "titleVi": "Ví liên kết với truyền thông của Trump di chuyển hơn 1.000 Bitcoin",
-      "summary": "Arkham labeled the recipient of 150 BTC as a Binance deposit address. Most of the bitcoin went to a different address that Arkham does not identify.",
-      "summaryVi": "Arkham đã gắn nhãn người nhận 150 BTC là địa chỉ gửi tiền Binance. Hầu hết bitcoin đã được chuyển đến một địa chỉ khác mà Arkham không xác định được.",
-      "content": "Arkham labeled the recipient of 150 BTC as a Binance deposit address. Most of the bitcoin went to a different address that Arkham does not identify.",
-      "contentVi": "Arkham đã gắn nhãn người nhận 150 BTC là địa chỉ gửi tiền Binance. Hầu hết bitcoin đã được chuyển đến một địa chỉ khác mà Arkham không xác định được.",
-      "source": "The Defiant",
-      "sourceUrl": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin",
-      "publishedAt": "2026-12-05T00:15:27.000Z",
-      "coins": [
-        "BTC"
-      ],
-      "featuredImage": "https://cdn.sanity.io/images/6oftkxoa/production/a6bb4ebe9d6cbece9264b54aec6c9d82d4b3caef-2048x1152.webp?fm=webp&q=85",
-      "brandCard": "/images/posts/vi-lien-ket-voi-truyen-thong-cua-trump-di-chuyen-hon-1-000-bitcoin-82ada0-card.svg",
-      "coverRemote": "https://cdn.sanity.io/images/6oftkxoa/production/a6bb4ebe9d6cbece9264b54aec6c9d82d4b3caef-2048x1152.webp?fm=webp&q=85",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 650.4806962222223
-    },
-    {
-      "id": "08dc1f7b0b84a134",
-      "slug": "cong-ty-luu-ky-anchorage-cho-biet-ho-chua-bao-gio-la-nguoi-giam-sat-bitcoin-cua--08dc1f",
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "titleVi": "Công ty lưu ký Anchorage cho biết họ chưa bao giờ là người giám sát bitcoin của Trump Media, bất chấp hồ sơ của SEC",
-      "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
-      "summaryVi": "Trump Media hai lần tuyên bố rằng Anchorage sẽ bảo vệ bitcoin của mình. Ngân hàng tiền điện tử cho biết họ chưa bao giờ cung cấp dịch vụ lưu ký cho công ty.",
-      "content": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
-      "contentVi": "Trump Media hai lần tuyên bố rằng Anchorage sẽ bảo vệ bitcoin của mình. Ngân hàng tiền điện tử cho biết họ chưa bao giờ cung cấp dịch vụ lưu ký cho công ty.",
-      "source": "CoinDesk",
-      "sourceUrl": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-      "publishedAt": "2026-12-04T23:59:34.000Z",
-      "coins": [
-        "BTC"
-      ],
-      "featuredImage": "https://cdn.sanity.io/images/s3y3vcno/production/6f58b6261551554863203082a7ca8c1c163f58cd-5680x3787.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "brandCard": "/images/posts/cong-ty-luu-ky-anchorage-cho-biet-ho-chua-bao-gio-la-nguoi-giam-sat-bitcoin-cua--08dc1f-card.svg",
-      "coverRemote": "https://cdn.sanity.io/images/s3y3vcno/production/6f58b6261551554863203082a7ca8c1c163f58cd-5680x3787.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 653.0880286666667
-    },
-    {
-      "id": "0a3f29972a29b21b",
-      "slug": "trump-media-uoc-cho-la-a-gap-phai-lenh-goi-ky-quy-oi-voi-khoan-vay-200-trieu-o-l-0a3f29",
-      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "titleVi": "Trump Media được cho là đã gặp phải lệnh gọi ký quỹ đối với khoản vay 200 triệu đô la được hỗ trợ bằng bitcoin",
-      "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
-      "summaryVi": "Trump Media đã vay 200 triệu USD từ Blockchain.com vào đầu tuần này, nhưng sự sụt giảm mạnh của bitcoin kể từ đó đã gây ra yêu cầu ký quỹ 25 triệu USD vào tối thứ Sáu, Reuters đưa tin.",
-      "content": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
-      "contentVi": "Trump Media đã vay 200 triệu USD từ Blockchain.com vào đầu tuần này, nhưng sự sụt giảm mạnh của bitcoin kể từ đó đã gây ra yêu cầu ký quỹ 25 triệu USD vào tối thứ Sáu, Reuters đưa tin.",
-      "source": "CoinDesk",
-      "sourceUrl": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "publishedAt": "2026-12-04T23:51:40.000Z",
-      "coins": [
-        "BTC"
-      ],
-      "featuredImage": "https://cdn.sanity.io/images/s3y3vcno/production/bdc3e99d8e18ce0244ef24e5c52d4f58eb05f3cc-5242x3496.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "brandCard": "/images/posts/trump-media-uoc-cho-la-a-gap-phai-lenh-goi-ky-quy-oi-voi-khoan-vay-200-trieu-o-l-0a3f29-card.svg",
-      "coverRemote": "https://cdn.sanity.io/images/s3y3vcno/production/bdc3e99d8e18ce0244ef24e5c52d4f58eb05f3cc-5242x3496.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 651.7489033333333
-    },
-    {
-      "id": "1e6767aa78b6993f",
-      "slug": "bitcoin-giam-ve-42-000-usd-hon-3-6-ty-usd-bi-thanh-ly-1e6767",
-      "title": "Bitcoin giảm về 42.000 USD, hơn 3,6 tỷ USD bị thanh lý",
-      "titleVi": "Bitcoin giảm về 42.000 USD, hơn 3,6 tỷ USD bị thanh lý",
-      "summary": "Bitcoin tiếp tục bị bán tháo về mức thấp chưa từng thấy kể từ tháng 02/2024 khi nỗi lo bị máy tính lượng tử bẻ gãy mã hóa khiến nhà đầu tư hoảng loạn.",
-      "summaryVi": "Bitcoin tiếp tục bị bán tháo về mức thấp chưa từng thấy kể từ tháng 02/2024 khi nỗi lo bị máy tính lượng tử bẻ gãy mã hóa khiến nhà đầu tư hoảng loạn.",
-      "content": "Bitcoin tiếp tục bị bán tháo về mức thấp chưa từng thấy kể từ tháng 02/2024 khi nỗi lo bị máy tính lượng tử bẻ gãy mã hóa khiến nhà đầu tư hoảng loạn.",
-      "contentVi": "Bitcoin tiếp tục bị bán tháo về mức thấp chưa từng thấy kể từ tháng 02/2024 khi nỗi lo bị máy tính lượng tử bẻ gãy mã hóa khiến nhà đầu tư hoảng loạn.",
-      "source": "Coin68",
-      "sourceUrl": "/bitcoin-giam-ve-42000-usd-hon-36-ty-usd-bi-thanh-ly/",
-      "publishedAt": "2026-12-04T23:45:00.000Z",
-      "coins": [
-        "BTC"
-      ],
-      "featuredImage": "/images/posts/bitcoin-giam-ve-42-000-usd-hon-3-6-ty-usd-bi-thanh-ly-1e6767-card.svg",
-      "brandCard": "/images/posts/bitcoin-giam-ve-42-000-usd-hon-3-6-ty-usd-bi-thanh-ly-1e6767-card.svg",
-      "coverRemote": null,
-      "imageSource": "generated",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "vi",
-      "score": 655.6922413333333
-    },
-    {
-      "id": "f129d2347846f114",
-      "slug": "ban-bitcoin-vi-noi-so-luong-tu-kiem-tra-xem-thong-tin-ang-nhap-ngan-hang-cua-ban-f129d2",
-      "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
-      "titleVi": "Bán Bitcoin vì nỗi sợ lượng tử? Kiểm tra xem thông tin đăng nhập ngân hàng của bạn thực sự bảo vệ những gì",
-      "summary": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects As Bitcoin faces quantum security concerns, only 52 of 97 major bank login sites use post-quantum key exchange.",
-      "summaryVi": "Bán Bitcoin vì nỗi sợ lượng tử? Kiểm tra xem thông tin đăng nhập ngân hàng của bạn thực sự bảo vệ những gì Khi Bitcoin phải đối mặt với những lo ngại về bảo mật lượng tử, chỉ 52 trong số 97 trang đăng nhập ngân hàng lớn sử dụng trao đổi khóa sau lượng tử.",
-      "content": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects\n\nAs Bitcoin faces quantum security concerns, only 52 of 97 major bank login sites use post-quantum key exchange.\n\nBy Liam 'Akiba' Wright Editor-in-Chief &bull; CryptoSlate\n\n01 The December scan found hybrid key exchange on 52 of 97 retail login hosts and 64 of 100 bank homepages. 02 The tests covered public TLS connections and left internal payments, transfer authorization, custody and ledgers outside their scope. 03 Draft BIP 360 proposes a Bitcoin output designed to limit long-term exposure of spending keys if the network adopts it. Make CryptoSlate preferred on Share\n\nPostQuantumSecurity.org found that 52 of 97 retail online-banking login hosts negotiated hybrid post-quantum key exchange in its Dec. 1, 2026 scan, up from 51 of 97 on Nov. 1, and this is key for Bitcoin investors.\n\nIn the same sample of the world’s 100 largest banks by assets, the homepage count stayed at 64 of 100.\n\nFor investors considering selling Bitcoin over quantum fears and depositing the proceeds at a bank, the scan offers a specific insight into the login.\n\nA compatible browser and login server can use the hybrid exchange to make traffic harder to decrypt later, even if someone records it today and a sufficiently powerful quantum computer comes along.\n\nThe test results sometimes differed between a bank’s homepage and its retail login. The tested JPMorgan Chase homepage at www.jpmorganchase.com and the retail login at secure.chase.com both negotiated the hybrid exchange.\n\nCiti’s corporate site at www.citigroup.com negotiated it, while the retail login the tracker tested at www.citi.com negotiated a classical connection.\n\nMore bank homepages negotiated hybrid TLS\n\nPublic endpoints at the world’s 100 largest banks by assets.\n\nPublic bank hosts negotiating hybrid key exchange On December 1, 2026, 64 of 100 bank homepages and 52 of 97 retail banking login hosts negotiated hybrid key exchange. Internal systems were outside the scan. SHARE OF TESTED HOSTS DEC. 1, 2026 Negotiated hybrid post-quantum key exchange Bank homepages 64 of 100 Retail banking login hosts 52 of 97 0% 50% 100% Public bank hosts negotiating hybrid key exchange On December 1, 2026, 64 of 100 bank homepages and 52 of 97 retail banking login hosts negotiated hybrid key exchange. Internal systems were outside the scan. SHARE OF TESTED HOSTS DEC. 1, 2026 Negotiated hybrid post-quantum key exchange Bank homepages 64 of 100 Retail banking login hosts 52 of 97 0% 50% 100%\n\nA bank’s homepage and retail login can negotiate different kinds of key exchange.\n\nThe scan covered public TLS handshakes. Internal payment, authorization, custody and ledger systems were outside its scope.\n\nPostQuantumSecurity.org bank adoption tracker IETF TLS hybrid key agreement standard Supporting facts\n\nPostQuantumSecurity.org recorded hybrid post-quantum key exchange at 64 of 100 bank homepages on Dec. 1, 2026, unchanged from Nov. 1. [1] PostQuantumSecurity.org's Dec. 1, 2026 scan of the S&P Global top 100 banks by assets found that 52 of 97 retail online-banking login hosts negotiated hybrid post-quantum key exchange, compared with 51 of 97 on Nov. 1. [1] The bank tracker measured whether an equipped client could negotiate hybrid ML-KEM with each public host. It did not assess how banks authorise transfers, operate payment systems, keep their ledgers or hold assets. [1] [2] In the Dec. 1, 2026 scan, the tested JPMorgan Chase homepage and Chase retail login both negotiated X25519MLKEM768. Citigroup's tested homepage negotiated it, while its tested retail login did not. [1] Method\n\nBar length represents the share of tested hosts negotiating hybrid post-quantum key exchange on Dec. 1, 2026. Widths use 64 ÷ 100 and 52 ÷ 97, with rounding only in SVG geometry. Counts use the tracker’s original denominators.\n\nThe scan covered public TLS handshakes. Internal payment, authorization, custody and ledger systems were outside its scope.\n\nThe Internet Engineering Task Force’s hybrid exchange is called X25519MLKEM768 and combines the widely used X25519 technique with ML-KEM-768, which is designed to withstand quantum attacks.\n\nI’m interested in… Crypto News The Catalyst · Daily Prediction Markets The Oracle · 2x weekly Products & Services The Shortlist · Weekly Email address \n\nIf confirmation is required, we’ll email you a link for each newsletter you choose. Free newsletters. Un\n\nThe browser and server use both to establish a secret and derive the keys that encrypt the session. The design aims to preserve confidentiality if either component holds up.\n\nAccording to the tracker's published methodology, if a content delivery network handles encryption for a bank’s website, the scan sees the connection to that network. The link from there to the bank, the bank’s payments and transfer authorization, and the systems that hold assets and record balances all need separate evidence.\n\nIn a separate Oct. 18 scan, LatticeScan reported that all 20 reachable Goldman Sachs public servers it tested negotiated hybrid key exchange.\n\nIn May 2024, JPMorgan Chase described a quantum key distribution test, a different technique it used to secure private network connections over a 100 Gbps fiber link between two data centers.\n\nA Bank of America job posting describes a system that tracks where the bank uses cryptography to help plan its transition. The US Department of the Treasury launched its Quantum-Readiness Task Force on Aug. 24 to coordinate the financial sector’s transition.\n\nRelated Reading NSA’s quantum security warning exposes a problem facing both banks and Bitcoin\n\nBitcoin nodes check that a transaction meets the conditions for spending the coins. Under the deployed Taproot spending rules, published as BIP 341 in the Bitcoin Improvement Proposals, nodes verify a Schnorr signature against the public key recorded in the output for a key-path spend.\n\nThe risk is that a sufficiently powerful future quantum computer could work back from an exposed public key to the private key and use it to sign a transaction.\n\nDraft BIP 360 proposes a new format called Pay-to-Merkle-Root. The output would commit to a set of spending rules and omit Taproot’s direct key-based spending path. That targets the risk of leaving a public key exposed while coins sit unspent, provided the keys in the spending rules stay hidden.\n\nThe draft leaves post-quantum signatures to separate work, including for situations where a conventional key is revealed as a transaction waits for confirmation.\n\nA bank or its hosting provider can change the settings on the public server it operates, while a new Bitcoin output needs network adoption.\n\nMoving coins into the proposed format would require activating the rules, supporting the format in wallets, and executing an on-chain transaction to move the funds.\n\nArticle context Mentioned in this article\n\nRelated Asset Bitcoin #1 BTC &middot; $44,981.26 24-hour change: down 12.32% Loading price history… Retry price chart 24H Down 12.32% 7D Down 24.55% 30D Down 44.15% Related Company Citigroup Global banking and financial services Related Company JPMorgan Banking and institutional financial services Related Company Goldman Sachs Banking and investment management group Posted in Featured Bitcoin Banking Wallets Quantum\n\nLiam 'Akiba' Wright Editor-in-Chief • CryptoSlate Also known as \"Akiba,\" Liam Wright is a reporter, podcast producer, and Editor-in-Chief at CryptoSlate. He believes that decentralized technology has the potential to make…\n\nGino Matos Reporter • CryptoSlate Gino Matos is a law school graduate and a seasoned journalist with six years of experience in the crypto industry. His expertise primarily focuses on the Brazilian blockchain…\n\nQuantum Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
-      "contentVi": "Bán Bitcoin vì nỗi sợ lượng tử? Kiểm tra xem thông tin đăng nhập ngân hàng của bạn thực sự bảo vệ những gì\n\nKhi Bitcoin phải đối mặt với những lo ngại về bảo mật lượng tử, chỉ 52 trong số 97 trang đăng nhập ngân hàng lớn sử dụng trao đổi khóa sau lượng tử.\n\nBởi Liam 'Akiba' Wright Tổng biên tập • CryptoSlate\n\n01 Quá trình quét tháng 12 đã tìm thấy trao đổi khóa kết hợp trên 52 trong số 97 máy chủ đăng nhập bán lẻ và 64 trong số 100 trang chủ ngân hàng. 02 Các thử nghiệm bao gồm các kết nối TLS công khai và để lại các khoản thanh toán nội bộ, ủy quyền chuyển nhượng, quyền giám sát và sổ cái nằm ngoài phạm vi của chúng. 03 Dự thảo BIP 360 đề xuất đầu ra Bitcoin được thiết kế để hạn chế việc sử dụng khóa chi tiêu trong thời gian dài nếu mạng áp dụng nó. Đặt CryptoSlate được ưu tiên trên Chia sẻ\n\nPostQuantumSecurity.org nhận thấy rằng 52 trong số 97 máy chủ đăng nhập ngân hàng trực tuyến bán lẻ đã đàm phán trao đổi khóa hậu lượng tử kết hợp trong lần quét ngày 1 tháng 12 năm 2026, tăng từ 51 trên 97 máy chủ vào ngày 1 tháng 11 và đây là chìa khóa cho các nhà đầu tư Bitcoin.\n\nTrong cùng một mẫu về 100 ngân hàng lớn nhất thế giới tính theo tài sản, số lượng trang chủ vẫn ở mức 64 trên 100.\n\nĐối với các nhà đầu tư đang cân nhắc việc bán Bitcoin vì lo ngại lượng tử và gửi số tiền thu được vào ngân hàng, quá trình quét cung cấp cái nhìn sâu sắc cụ thể về thông tin đăng nhập.\n\nMột trình duyệt và máy chủ đăng nhập tương thích có thể sử dụng trao đổi kết hợp để khiến lưu lượng truy cập khó giải mã hơn sau này, ngay cả khi ai đó ghi lại nó ngay hôm nay và có một máy tính lượng tử đủ mạnh xuất hiện.\n\nKết quả kiểm tra đôi khi khác nhau giữa trang chủ của ngân hàng và thông tin đăng nhập bán lẻ của ngân hàng đó. Trang chủ JPMorgan Chase đã được thử nghiệm tại www.jpmorganchase.com và thông tin đăng nhập bán lẻ tại safe.chase.com đều đã đàm phán về sàn giao dịch kết hợp.\n\nTrang web công ty của Citi tại www.citigroup.com đã thương lượng về nó, trong khi thông tin đăng nhập bán lẻ mà công cụ theo dõi đã thử nghiệm tại www.citi.com đã thương lượng về một kết nối cổ điển.\n\nThêm trang chủ ngân hàng thương lượng TLS lai\n\nĐiểm cuối công khai tại 100 ngân hàng lớn nhất thế giới tính theo tài sản.\n\nChủ ngân hàng đại chúng đàm phán trao đổi khóa kết hợp Vào ngày 1 tháng 12 năm 2026, 64 trong số 100 trang chủ ngân hàng và 52 trong số 97 máy chủ đăng nhập ngân hàng bán lẻ đã đàm phán trao đổi khóa kết hợp. Hệ thống nội bộ nằm ngoài tầm quét. CHIA SẺ CỦA MÁY CHỦ ĐƯỢC KIỂM TRA THÁNG 12. Ngày 1 tháng 1 năm 2026 Trao đổi khóa kết hợp sau lượng tử có đàm phán Trang chủ ngân hàng 64 trên 100 máy chủ đăng nhập ngân hàng bán lẻ 52 trên 97 0% 50% 100% Máy chủ ngân hàng đại chúng đàm phán trao đổi khóa kết hợp Vào ngày 1 tháng 12 năm 2026, 64 trong số 100 trang chủ ngân hàng và 52 trong số 97 máy chủ đăng nhập ngân hàng bán lẻ đã đàm phán trao đổi khóa kết hợp. Hệ thống nội bộ nằm ngoài tầm quét. CHIA SẺ CỦA MÁY CHỦ ĐƯỢC KIỂM TRA THÁNG 12. Ngày 1 tháng 1 năm 2026 Trao đổi khóa kết hợp sau lượng tử có đàm phán Trang chủ ngân hàng 64 trên 100 Máy chủ đăng nhập ngân hàng bán lẻ 52 trên 97 0% 50% 100%\n\nTrang chủ của ngân hàng và thông tin đăng nhập bán lẻ có thể thương lượng các loại trao đổi khóa khác nhau.\n\nQuá trình quét bao gồm các bắt tay TLS công khai. Các hệ thống thanh toán nội bộ, ủy quyền, lưu ký và sổ cái nằm ngoài phạm vi của nó.\n\nTiêu chuẩn thỏa thuận khóa kết hợp IETF TLS của ngân hàng PostQuantumSecurity.org Các thông tin hỗ trợPostQuantumSecurity.org đã ghi nhận hoạt động trao đổi khóa hậu lượng tử kết hợp tại 64 trong số 100 trang chủ ngân hàng vào ngày 1 tháng 12 năm 2026, không thay đổi so với ngày 1 tháng 11. [1] Bản quét ngày 1 tháng 12 năm 2026 của PostQuantumSecurity.org đối với 100 ngân hàng hàng đầu theo tài sản của S&P Global cho thấy rằng 52 trong số 97 máy chủ đăng nhập ngân hàng trực tuyến bán lẻ đã đàm phán trao đổi khóa sau lượng tử kết hợp, so với 51 trong số đó 97 vào ngày 1 tháng 11. [1] Công cụ theo dõi ngân hàng đã đo lường xem liệu một khách hàng được trang bị có thể đàm phán ML-KEM lai với mỗi máy chủ công khai hay không. Nó không đánh giá cách các ngân hàng ủy quyền chuyển khoản, vận hành hệ thống thanh toán, lưu giữ sổ cái hoặc nắm giữ tài sản. [1] [2] Trong lần quét ngày 1 tháng 12 năm 2026, trang chủ JPMorgan Chase được thử nghiệm và thông tin đăng nhập bán lẻ Chase đều đã đàm phán X25519MLKEM768. Trang chủ được thử nghiệm của Citigroup đã thương lượng được điều đó, trong khi thông tin đăng nhập bán lẻ được thử nghiệm của nó thì không. [1] Phương pháp\n\nĐộ dài thanh thể hiện tỷ lệ máy chủ được thử nghiệm đàm phán trao đổi khóa hậu lượng tử kết hợp vào ngày 1 tháng 12 năm 2026. Chiều rộng sử dụng 64 ữ 100 và 52 ữ 97, chỉ làm tròn ở dạng hình học SVG. Số đếm sử dụng mẫu số ban đầu của trình theo dõi.\n\nQuá trình quét bao gồm các bắt tay TLS công khai. Các hệ thống thanh toán nội bộ, ủy quyền, lưu ký và sổ cái nằm ngoài phạm vi của nó.\n\nTrao đổi kết hợp của Lực lượng đặc nhiệm kỹ thuật Internet được gọi là X25519MLKEM768 và kết hợp kỹ thuật X25519 được sử dụng rộng rãi với ML-KEM-768, được thiết kế để chống lại các cuộc tấn công lượng tử.\n\nTôi quan tâm đến… Tin tức về tiền điện tử The Catalyst · Thị trường dự đoán hàng ngày The Oracle · 2x sản phẩm và dịch vụ hàng tuần Danh sách rút gọn · Địa chỉ email hàng tuần \n\nNếu cần xác nhận, chúng tôi sẽ gửi cho bạn một liên kết qua email cho mỗi bản tin bạn chọn. Bản tin miễn phí. Un\n\nTrình duyệt và máy chủ sử dụng cả hai để thiết lập bí mật và lấy khóa mã hóa phiên. Thiết kế nhằm mục đích duy trì tính bảo mật nếu một trong hai thành phần được giữ nguyên.\n\nTheo phương pháp được công bố của trình theo dõi, nếu mạng phân phối nội dung xử lý mã hóa cho trang web của ngân hàng thì quá trình quét sẽ thấy kết nối với mạng đó. Mối liên kết từ đó với ngân hàng, các khoản thanh toán và ủy quyền chuyển khoản của ngân hàng cũng như các hệ thống lưu giữ tài sản và số dư hồ sơ đều cần bằng chứng riêng biệt.\n\nTrong một lần quét riêng biệt vào ngày 18 tháng 10, LatticeScan đã báo cáo rằng tất cả 20 máy chủ công cộng Goldman Sachs có thể truy cập được mà họ đã thử nghiệm trao đổi khóa lai đã đàm phán.\n\nVào tháng 5 năm 2024, JPMorgan Chase đã mô tả thử nghiệm phân phối khóa lượng tử, một kỹ thuật khác được sử dụng để bảo mật các kết nối mạng riêng qua liên kết cáp quang 100 Gbps giữa hai trung tâm dữ liệu.\n\nMột bài đăng tuyển dụng của Bank of America mô tả một hệ thống theo dõi nơi ngân hàng sử dụng mật mã để giúp lập kế hoạch chuyển đổi. Bộ Tài chính Hoa Kỳ đã thành lập Lực lượng Đặc nhiệm Sẵn sàng Lượng tử vào ngày 24 tháng 8 để điều phối quá trình chuyển đổi của ngành tài chính.\n\nĐọc liên quan Cảnh báo bảo mật lượng tử của NSA cho thấy một vấn đề mà cả ngân hàng và Bitcoin đang phải đối mặt\n\nCác nút bitcoin kiểm tra xem giao dịch có đáp ứng các điều kiện để chi tiêu tiền hay không. Theo quy tắc chi tiêu Taproot đã triển khai, được xuất bản dưới dạng BIP 341 trong Đề xuất cải tiến Bitcoin, các nút xác minh chữ ký Schnorr dựa trên khóa chung được ghi trong đầu ra cho chi tiêu đường dẫn khóa.Rủi ro là một máy tính lượng tử trong tương lai đủ mạnh có thể hoạt động ngược từ khóa chung bị lộ sang khóa riêng và sử dụng nó để ký giao dịch.\n\nDự thảo BIP 360 đề xuất một định dạng mới gọi là Trả tiền cho Merkle-Root. Đầu ra sẽ cam kết tuân theo một bộ quy tắc chi tiêu và bỏ qua đường dẫn chi tiêu dựa trên khóa trực tiếp của Taproot. Điều đó nhắm đến nguy cơ để lộ khóa công khai trong khi tiền xu chưa được sử dụng, miễn là các khóa trong quy tắc chi tiêu vẫn được ẩn.\n\nDự thảo để lại các chữ ký hậu lượng tử để phân tách công việc, bao gồm cả các tình huống trong đó khóa thông thường được tiết lộ khi giao dịch chờ xác nhận.\n\nNgân hàng hoặc nhà cung cấp dịch vụ lưu trữ của ngân hàng đó có thể thay đổi cài đặt trên máy chủ công cộng mà nó vận hành, trong khi sản lượng Bitcoin mới cần được áp dụng trên mạng.\n\nViệc chuyển tiền sang định dạng được đề xuất sẽ yêu cầu kích hoạt các quy tắc, hỗ trợ định dạng trong ví và thực hiện giao dịch trực tuyến để chuyển tiền.\n\nBối cảnh bài viết được đề cập trong bài viết này\n\nTài sản liên quan Bitcoin #1 BTC · 44.981,26 USD Thay đổi trong 24 giờ: giảm 12,32% Đang tải lịch sử giá… Thử lại biểu đồ giá 24 giờ Giảm 12,32% 7 ngày Giảm 24,55% 30 ngày Giảm 44,15% Công ty liên quan Citigroup Dịch vụ tài chính và ngân hàng toàn cầu Công ty liên quan JPMorgan Dịch vụ tài chính tổ chức và ngân hàng Công ty liên quan Goldman Sachs Nhóm quản lý đầu tư và ngân hàng Đăng trong Ví ngân hàng Bitcoin nổi bật Quantum\n\nLiam 'Akiba' Wright Tổng biên tập • CryptoSlate Còn được gọi là \"Akiba\", Liam Wright là phóng viên, nhà sản xuất podcast và Tổng biên tập tại CryptoSlate. Ông tin rằng công nghệ phi tập trung có tiềm năng tạo ra…\n\nPhóng viên Gino Matos • CryptoSlate Gino Matos là sinh viên tốt nghiệp trường luật và là nhà báo dày dạn kinh nghiệm với sáu năm kinh nghiệm trong ngành tiền điện tử. Chuyên môn của ông chủ yếu tập trung vào blockchain Brazil…\n\nCác nhà phát triển Bitcoin lượng tử xác định ba thay đổi cần thiết để kích hoạt các giao dịch kháng lượng tử",
-      "source": "CryptoSlate",
-      "sourceUrl": "https://cryptoslate.com/selling-bitcoin-over-quantum-fears-check-what-your-banks-login-actually-protects/",
-      "publishedAt": "2026-12-04T23:40:30.000Z",
-      "coins": [
-        "BTC"
-      ],
-      "featuredImage": "https://cryptoslate.com/wp-content/uploads/2026/12/bank-login-privacy.webp",
-      "brandCard": "/images/posts/ban-bitcoin-vi-noi-so-luong-tu-kiem-tra-xem-thong-tin-ang-nhap-ngan-hang-cua-ban-f129d2-card.svg",
-      "coverRemote": "https://cryptoslate.com/wp-content/uploads/2026/12/bank-login-privacy.webp",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 644.7729561666667
-    },
-    {
-      "id": "3f593d2d92cef39d",
-      "slug": "cong-ty-me-kraken-payward-vuot-qua-rao-can-chinh-e-tro-thanh-ngan-hang-uy-thac-t-3f593d",
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "titleVi": "Công ty mẹ Kraken Payward vượt qua rào cản chính để trở thành ngân hàng ủy thác tiền điện tử của Hoa Kỳ",
-      "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
-      "summaryVi": "Ngân hàng ủy thác được đề xuất sẽ cung cấp dịch vụ lưu ký tiền điện tử theo quy định của liên bang cho các tổ chức và cá nhân.",
-      "content": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
-      "contentVi": "Ngân hàng ủy thác được đề xuất sẽ cung cấp dịch vụ lưu ký tiền điện tử theo quy định của liên bang cho các tổ chức và cá nhân.",
-      "source": "CoinDesk",
-      "sourceUrl": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-      "publishedAt": "2026-12-04T23:08:22.000Z",
-      "coins": [],
-      "featuredImage": "https://cdn.sanity.io/images/s3y3vcno/production/60eaa4392d735a85d254d5ac89ec08baf0b7a62e-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "brandCard": "/images/posts/cong-ty-me-kraken-payward-vuot-qua-rao-can-chinh-e-tro-thanh-ngan-hang-uy-thac-t-3f593d-card.svg",
-      "coverRemote": "https://cdn.sanity.io/images/s3y3vcno/production/60eaa4392d735a85d254d5ac89ec08baf0b7a62e-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 644.4565939166666
-    },
-    {
-      "id": "ddbd315cb16e3058",
-      "slug": "hyperliquid-cho-biet-kien-truc-blockchain-cua-no-co-the-giup-viec-di-chuyen-bao--ddbd31",
-      "title": "Hyperliquid says its blockchain architecture could make quantum security migration easier",
-      "titleVi": "Hyperliquid cho biết kiến ​​trúc blockchain của nó có thể giúp việc di chuyển bảo mật lượng tử trở nên dễ dàng hơn",
-      "summary": "Hyperliquid says its blockchain architecture could make quantum security migration easier Hyperliquid targets Q1 2027 for a quantum-resistant signature proposal covering users and network validators.",
-      "summaryVi": "Hyperliquid cho biết kiến trúc blockchain của nó có thể giúp việc di chuyển bảo mật lượng tử trở nên dễ dàng hơn Hyperliquid nhắm mục tiêu vào Quý 1 năm 2027 cho đề xuất chữ ký kháng lượng tử bao gồm người dùng và trình xác thực mạng.",
-      "content": "Hyperliquid says its blockchain architecture could make quantum security migration easier\n\nHyperliquid targets Q1 2027 for a quantum-resistant signature proposal covering users and network validators.\n\nBy Liam 'Akiba' Wright Editor-in-Chief &bull; CryptoSlate\n\n01 Hyperliquid expects to share a post-quantum signature proposal in Q1 2027, with testnet and mainnet releases to follow. 02 Hyperliquid says users and validators rely on the same signature scheme and that HyperBFT does not aggregate signatures. 03 Hyperliquid says users need take no action now and that official channels and its documentation will carry any migration instructions. Make CryptoSlate preferred on Share\n\nHyperliquid expects to share a technical proposal for post-quantum signatures in the first quarter of 2027, as outlined in a Dec. 4 post.\n\nThe project called the transition a top priority and said testnet and mainnet releases would follow.\n\nHyperliquid assets on its layer-1 (L1) blockchain were safe against known attacks at the time of the announcement, and users did not need to take action. The project said any steps users eventually need to take will come through Hyperliquid's official channels and documentation.\n\nHyperliquid’s path to post-quantum signatures\n\nOne signature scheme currently authenticates both users and validators.\n\nHyperliquid's announcement, proposal and release sequence THE ANNOUNCED SEQUENCE DEC. 4, 2026 Q1 2027 EXPECTED UNDATED UNDATED Announcement Technical proposal Testnet release Mainnet release Sequence shown without a time scale. TODAY’S SIGNING SCHEME secp256k1 ECDSA One signature scheme User signatures Authorize actions on the chain Validator signatures Authenticate consensus participants Hyperliquid's announcement, proposal and release sequence THE ANNOUNCED SEQUENCE DEC. 4, 2026 Announcement Q1 2027 EXPECTED Technical proposal UNDATED Testnet release UNDATED Mainnet release Sequence shown without a time scale. TODAY’S SIGNING SCHEME secp256k1 ECDSA User signatures Validator signatures Authorize actions Authenticate consensus on the chain participants\n\nThe planned sequence runs from a Q1 2027 proposal to testnet and mainnet releases.\n\nThe replacement signature scheme and the testnet and mainnet dates remain unspecified.\n\n@HyperliquidX, Dec. 4 announcement Supporting facts\n\nReported statement On Dec. 4, @HyperliquidX called moving the Hyperliquid L1 to post-quantum cryptography a top priority. [1] Reported statement @HyperliquidX expects to share a technical proposal in Q1 2027, followed by testnet and mainnet releases. The announcement gives neither release a date and names no replacement signature scheme. [1] Reported statement @HyperliquidX said the L1 uses secp256k1 ECDSA to authenticate users and validators. It said HyperBFT uses neither BLS nor another signature aggregation scheme. [1] Method\n\nThe milestones follow the order in Hyperliquid’s Dec. 4 announcement. Connector lengths show the sequence and carry no numeric meaning.\n\nThe replacement signature scheme and the testnet and mainnet dates remain unspecified.\n\nHyperliquid says its network uses one digital signature scheme, secp256k1 ECDSA, for two jobs.\n\nI’m interested in… Crypto News The Catalyst · Daily Prediction Markets The Oracle · 2x weekly Products & Services The Shortlist · Weekly Email address \n\nIf confirmation is required, we’ll email you a link for each newsletter you choose. Free newsletters. Un\n\nUsers sign to authorize actions on the blockchain, while validator signatures authenticate the nodes that take part in consensus, the process that keeps the network in agreement about the order of its transactions.\n\nIf an attacker could defeat a signature scheme, they could forge the approval the network expects. Post-quantum signatures are designed to keep that authentication secure against future quantum-computer attacks.\n\nThe project's consensus protocol, HyperBFT, relies on neither BLS nor other methods for combining signatures, according to the announcement. Hyperliquid said each validator and non-validating node executes the full chain, and that authenticating users and validators is the L1 protocol's only use of public-key cryptography.\n\nThe project says fewer cryptographic dependencies make migration simpler.\n\nHyperCore runs the on-chain perpetual futures and spot order books, and HyperEVM runs Ethereum-style smart contracts. HyperEVM blocks share HyperBFT consensus with the rest of the chain, so changing validator authentication would affect the consensus layer supporting both environments.\n\nHyperliquid's current user signatures follow the same scheme as other chains built around the Ethereum Virtual Machine. The project wants to follow the post-quantum standards adopted by Ethereum and the broader EVM ecosystem so the wallets and tools built for those networks can continue working on Hyperliquid.\n\nRelated Reading As quantum ‘Q-Day' jumps to 2029, Ethereum faces a new fight over what to do with coins left in old wallets\n\nSolana set March 31, 2027, as the target for bringing post-quantum asset security to mainnet. Meanwhile, the Ethereum Foundation aims to reach broader post-quantum security before the end of 2027.\n\nWhere users will get migration instructions\n\nHyperliquid used its announcement to single out messages asking users to move funds or share a private key or seed phrase as examples of scams to watch for.\n\nThe project's official channels and documentation are where it says any migration guidance will appear as the work progresses.\n\nThe proposal could bring the technical and user questions together. For people trading or using apps on Hyperliquid, the practical question is how their current wallets will authorize transactions once the project changes the underlying signatures.\n\nThe December announcement gives them time to review the proposed design and leaves instructions for their own accounts for later.\n\nArticle context Mentioned in this article\n\nRelated Product Hyperliquid DEX A decentralized trading application Posted in Featured Technology Governance Quantum\n\nLiam 'Akiba' Wright Editor-in-Chief • CryptoSlate Also known as \"Akiba,\" Liam Wright is a reporter, podcast producer, and Editor-in-Chief at CryptoSlate. He believes that decentralized technology has the potential to make…\n\nGino Matos Reporter • CryptoSlate Gino Matos is a law school graduate and a seasoned journalist with six years of experience in the crypto industry. His expertise primarily focuses on the Brazilian blockchain…\n\nCensorship Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
-      "contentVi": "Hyperliquid cho biết kiến trúc blockchain của nó có thể giúp việc di chuyển bảo mật lượng tử trở nên dễ dàng hơn\n\nHyperliquid nhắm mục tiêu vào Quý 1 năm 2027 cho đề xuất chữ ký kháng lượng tử bao gồm người dùng và trình xác thực mạng.\n\nBởi Liam 'Akiba' Wright Tổng biên tập • CryptoSlate\n\n01 Hyperliquid dự kiến ​​sẽ chia sẻ đề xuất chữ ký hậu lượng tử vào quý 1 năm 2027, sau đó là các bản phát hành testnet và mainnet. 02 Hyperliquid cho biết người dùng và người xác thực dựa trên cùng một sơ đồ chữ ký và HyperBFT không tổng hợp chữ ký. 03 Hyperliquid cho biết người dùng không cần thực hiện hành động nào ngay bây giờ và các kênh chính thức cũng như tài liệu của nó sẽ có bất kỳ hướng dẫn di chuyển nào. Đặt CryptoSlate được ưu tiên trên Chia sẻ\n\nHyperliquid dự kiến ​​sẽ chia sẻ đề xuất kỹ thuật về chữ ký hậu lượng tử vào quý đầu tiên của năm 2027, như đã nêu trong bài đăng ngày 4 tháng 12.\n\nDự án gọi việc chuyển đổi là ưu tiên hàng đầu và cho biết các bản phát hành testnet và mainnet sẽ theo sau.\n\nTài sản siêu thanh khoản trên blockchain lớp 1 (L1) của nó an toàn trước các cuộc tấn công đã biết tại thời điểm thông báo và người dùng không cần phải thực hiện hành động. Dự án cho biết bất kỳ bước nào mà người dùng cần thực hiện cuối cùng sẽ được thực hiện thông qua các kênh và tài liệu chính thức của Hyperliquid.\n\nCon đường siêu thanh khoản đến chữ ký hậu lượng tử\n\nMột sơ đồ chữ ký hiện đang xác thực cả người dùng và người xác thực.\n\nTrình tự thông báo, đề xuất và phát hành của Hyperliquid TRÌNH TỰ ĐƯỢC CÔNG BỐ THÁNG 12. 4, 2026 Q1 2027 DỰ KIẾN CHƯA NGÀY Thông báo Đề xuất kỹ thuật Phát hành Testnet Phát hành Mainnet Trình tự hiển thị không có thang thời gian. SCHEME KÝ HÔM NAY secp256k1 ECDSA Sơ đồ một chữ ký Chữ ký của người dùng Cho phép hành động trên chuỗi Chữ ký của người xác thực Xác thực những người tham gia đồng thuận Trình tự thông báo, đề xuất và phát hành của Hyperliquid TRÌNH TỰ ĐƯỢC CÔNG BỐ THÁNG 12. Ngày 4 tháng 1 năm 2026 Thông báo Q1 2027 DỰ KIẾN Đề xuất kỹ thuật CHƯA NGÀY Phát hành Testnet KHÔNG NGÀY Phát hành Mainnet CHƯA NGÀY Trình tự hiển thị không có thang thời gian. SCHEME KÝ HÔM NAY secp256k1 ECDSA Chữ ký của người dùng Chữ ký của người xác thực Chữ ký của người xác thực Ủy quyền hành động Xác thực sự đồng thuận của những người tham gia chuỗi\n\nTrình tự được lên kế hoạch bắt đầu từ đề xuất quý 1 năm 2027 cho đến các bản phát hành mạng thử nghiệm và mạng chính.\n\nSơ đồ chữ ký thay thế cũng như ngày tháng của mạng thử nghiệm và mạng chính vẫn chưa được chỉ định.\n\n@HyperliquidX, thông báo ngày 4 tháng 12 Thông tin hỗ trợ\n\nTuyên bố được báo cáo Vào ngày 4 tháng 12, @HyperliquidX đã gọi việc chuyển Hyperliquid L1 sang mật mã hậu lượng tử là ưu tiên hàng đầu. [1] Tuyên bố được báo cáo @HyperliquidX dự kiến ​​​​sẽ chia sẻ đề xuất kỹ thuật vào quý 1 năm 2027, sau đó là các bản phát hành testnet và mainnet. Thông báo không đưa ra ngày phát hành và tên không có sơ đồ chữ ký thay thế. [1] Tuyên bố được báo cáo @HyperliquidX cho biết L1 sử dụng secp256k1 ECDSA để xác thực người dùng và người xác nhận. Nó cho biết HyperBFT không sử dụng BLS hay sơ đồ tổng hợp chữ ký nào khác. [1] Phương pháp\n\nCác cột mốc quan trọng tuân theo thứ tự trong thông báo ngày 4 tháng 12 của Hyperliquid. Độ dài đầu nối hiển thị trình tự và không mang ý nghĩa số.\n\nSơ đồ chữ ký thay thế cũng như ngày tháng của mạng thử nghiệm và mạng chính vẫn chưa được chỉ định.\n\nHyperliquid cho biết mạng của họ sử dụng một sơ đồ chữ ký số, secp256k1 ECDSA, cho hai công việc.Tôi quan tâm đến… Tin tức về tiền điện tử The Catalyst · Thị trường dự đoán hàng ngày The Oracle · 2x sản phẩm và dịch vụ hàng tuần Danh sách rút gọn · Địa chỉ email hàng tuần \n\nNếu cần xác nhận, chúng tôi sẽ gửi cho bạn một liên kết qua email cho mỗi bản tin bạn chọn. Bản tin miễn phí. Un\n\nNgười dùng ký để ủy quyền các hành động trên blockchain, trong khi chữ ký của người xác thực xác thực các nút tham gia đồng thuận, quy trình giữ cho mạng luôn thống nhất về thứ tự giao dịch của nó.\n\nNếu kẻ tấn công có thể đánh bại sơ đồ chữ ký, chúng có thể giả mạo sự chấp thuận mà mạng mong đợi. Chữ ký hậu lượng tử được thiết kế để giữ an toàn cho xác thực đó trước các cuộc tấn công máy tính lượng tử trong tương lai.\n\nTheo thông báo, giao thức đồng thuận của dự án, HyperBFT, không dựa vào BLS hay các phương pháp khác để kết hợp chữ ký. Hyperliquid cho biết mỗi nút xác thực và nút không xác thực thực thi toàn bộ chuỗi và việc xác thực người dùng và trình xác thực là cách sử dụng mật mã khóa công khai duy nhất của giao thức L1.\n\nDự án cho biết ít phụ thuộc vào mật mã hơn nên việc di chuyển trở nên đơn giản hơn.\n\nHyperCore điều hành các sổ đặt hàng giao ngay và hợp đồng tương lai vĩnh viễn trên chuỗi, còn HyperEVM chạy các hợp đồng thông minh kiểu Ethereum. Các khối HyperEVM chia sẻ sự đồng thuận HyperBFT với phần còn lại của chuỗi, do đó, việc thay đổi xác thực trình xác thực sẽ ảnh hưởng đến lớp đồng thuận hỗ trợ cả hai môi trường.\n\nChữ ký người dùng hiện tại của Hyperliquid tuân theo sơ đồ tương tự như các chuỗi khác được xây dựng xung quanh Máy ảo Ethereum. Dự án muốn tuân theo các tiêu chuẩn hậu lượng tử được Ethereum và hệ sinh thái EVM rộng hơn áp dụng để ví và công cụ được xây dựng cho các mạng đó có thể tiếp tục hoạt động trên Hyperliquid.\n\nBài đọc liên quan Khi 'Q-Day' lượng tử bước sang năm 2029, Ethereum phải đối mặt với một cuộc chiến mới về việc phải làm gì với số tiền còn sót lại trong ví cũ\n\nSolana đặt ngày 31 tháng 3 năm 2027 làm mục tiêu đưa bảo mật tài sản hậu lượng tử vào mạng chính. Trong khi đó, Ethereum Foundation đặt mục tiêu đạt được mức độ bảo mật hậu lượng tử rộng hơn trước cuối năm 2027.\n\nNơi người dùng sẽ nhận được hướng dẫn di chuyển\n\nHyperliquid đã sử dụng thông báo của mình để chọn ra các tin nhắn yêu cầu người dùng chuyển tiền hoặc chia sẻ khóa riêng tư hoặc cụm từ hạt giống làm ví dụ về các trò gian lận cần đề phòng.\n\nCác kênh và tài liệu chính thức của dự án là nơi cho biết mọi hướng dẫn di chuyển sẽ xuất hiện khi công việc tiến triển.\n\nĐề xuất có thể tập hợp các câu hỏi về kỹ thuật và người dùng. Đối với những người giao dịch hoặc sử dụng ứng dụng trên Hyperliquid, câu hỏi thực tế là ví hiện tại của họ sẽ ủy quyền giao dịch như thế nào sau khi dự án thay đổi chữ ký cơ bản.\n\nThông báo tháng 12 cho họ thời gian để xem xét thiết kế được đề xuất và để lại hướng dẫn cho tài khoản của họ sau này.\n\nBối cảnh bài viết được đề cập trong bài viết này\n\nSản phẩm liên quan Hyperliquid DEX Một ứng dụng giao dịch phi tập trung Đăng trong Công nghệ nổi bật Quản trị Lượng tử\n\nLiam 'Akiba' Wright Tổng biên tập • CryptoSlate Còn được gọi là \"Akiba\", Liam Wright là phóng viên, nhà sản xuất podcast và Tổng biên tập tại CryptoSlate. Ông tin rằng công nghệ phi tập trung có tiềm năng tạo ra…Phóng viên Gino Matos • CryptoSlate Gino Matos là sinh viên tốt nghiệp trường luật và là nhà báo dày dạn kinh nghiệm với sáu năm kinh nghiệm trong ngành tiền điện tử. Chuyên môn của ông chủ yếu tập trung vào blockchain Brazil…\n\nKiểm duyệt Nâng cấp chống kiểm duyệt của Ethereum mất đi sự hỗ trợ từ hai tác giả của chính nó khi mối lo ngại về lượng tử gia tăng",
-      "source": "CryptoSlate",
-      "sourceUrl": "https://cryptoslate.com/hyperliquid-says-its-blockchain-architecture-could-make-quantum-security-migration-easier/",
-      "publishedAt": "2026-12-04T22:50:36.000Z",
-      "coins": [
-        "ETH",
-        "SOL"
-      ],
-      "featuredImage": "https://cryptoslate.com/wp-content/uploads/2026/12/hyperliquid-signature-proposal.webp",
-      "brandCard": "/images/posts/hyperliquid-cho-biet-kien-truc-blockchain-cua-no-co-the-giup-viec-di-chuyen-bao--ddbd31-card.svg",
-      "coverRemote": "https://cryptoslate.com/wp-content/uploads/2026/12/hyperliquid-signature-proposal.webp",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 636.3588145
-    },
-    {
-      "id": "43357809d2756a3e",
-      "slug": "tai-sao-metaplanet-co-the-ban-bitcoin-e-mua-lai-co-phieu-cua-minh-433578",
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "titleVi": "Tại sao Metaplanet có thể bán Bitcoin để mua lại cổ phiếu của mình",
-      "summary": "− 16.84% TRX $0.2596 − 7.11% LINK $7.57 − 11.03% ZEC $851.61 − 6.05% ADA $0.1231 − 11.86% XRP $0.7466 − 11.05% ETH $1,414.61 − 9.16% BTC $45,082.16 − 12.06% XMR $264.76 − 24.32% BNB $443.43 − 12.81% XLM $0.1060 − 6.44% SOL $57.86 − 14.52% HYPE $60.20 − 5.",
-      "summaryVi": "− 16,84% TRX $0,2596 − 7,11% LINK $7,57 − 11,03% ZEC $851,61 − 6,05% ADA $0,1231 − 11,86% XRP $0,7466 − 11,05% ETH $1.414,61 − 9,16% BTC $45,082,16 − 12,06% XMR $264,76 − 24,32% BNB $443,43 − 12,81% XLM $0,1060 − 6,44% SOL $57,86 − 14,52% HYPE $60,20 − 5,62% Viết bởi biên tập viê…",
-      "content": "− 16.84% TRX $0.2596 − 7.11% LINK $7.57 − 11.03% ZEC $851.61 − 6.05% ADA $0.1231 − 11.86% XRP $0.7466 − 11.05% ETH $1,414.61 − 9.16% BTC $45,082.16 − 12.06% XMR $264.76 − 24.32% BNB $443.43 − 12.81% XLM $0.1060 − 6.44% SOL $57.86 − 14.52% HYPE $60.20 − 5.62%\n\nWritten by Adrian Zmudzinski staff writer Edited by Ana Paula Pereira staff editor Written by Adrian Zmudzinski staff writer Edited by Ana Paula Pereira staff editor\n\nWhy Metaplanet might sell Bitcoin to buy back its stock\n\nLatest News Published Dec 4, 2026 Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.\n\nBitcoin treasury Metaplanet’s 100,000 BTC target is gone. A buyback could put more Bitcoin behind each share even if investors keep pricing the stock at the same percentage discount.\n\nOn Sept. 15, a share of Bitcoin treasury Empery Digital traded at $2.88 against net asset value of $4.72 per share. The US Bitcoin treasury company still traded at a 39% discount after spending about $150 million on buybacks.\n\nJapan’s Metaplanet dropped its year-end target of 100,000 BTC on Dec. 4 and gave itself the option to sell Bitcoin to buy back stock. If it buys those shares cheaply enough, it can hold fewer coins and still leave more Bitcoin behind each share investors keep.\n\nSuppose a treasury holds 100 BTC, has no other assets or liabilities, and has 100 shares that each trade for the equivalent of 0.8 BTC. Selling eight coins to retire 10 shares leaves 92 BTC spread across 90 shares, about 2.2% more Bitcoin per share before taxes and costs.\n\nRelated: Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings\n\nBy Nov. 30, Metaplanet had already bought back 108.7 million shares with proceeds from a convertible bond issue. Its new policy allows Bitcoin sales in stages, with roughly 15% of group holdings as of Dec. 4 as a guideline and no fixed timetable.\n\nEmpery sold 60 BTC to fund one round of repurchases in March and had bought back 26.2 million shares by September. With its stock still trading at a discount, the board weighed further buybacks and liquidation before deciding to invest in AI data centers.\n\nMonths after selling uranium to buy back discounted shares, Yellow Cake could issue new stock at net asset value to buy more uranium. What brought investors back on those terms, and could Metaplanet follow the same path?\n\nSign up for Cointelegraph’s Daybreak newsletter to read the full analysis.\n\nMagazine: EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack\n\nCointelegraph is committed to providing independent, high-quality journalism across the crypto, blockchain, AI, and fintech industries.\n\nAll news, reviews, and analyses are produced with full journalistic independence and integrity. For more details on our standards and processes, please read our Editorial Policy .",
-      "contentVi": "− 16,84% TRX $0,2596 − 7,11% LINK $7,57 − 11,03% ZEC $851,61 − 6,05% ADA $0,1231 − 11,86% XRP $0,7466 − 11,05% ETH $1.414,61 − 9,16% BTC $45,082,16 − 12,06% XMR $264,76 − 24,32% BNB $443,43 − 12,81% XLM $0,1060 − 6,44% SOL $57,86 − 14,52% HYPE $60,20 − 5,62%\n\nViết bởi biên tập viên Adrian Zmudzinski Biên tập bởi biên tập viên Ana Paula Pereira Viết bởi biên tập viên Adrian Zmudzinski Biên tập bởi biên tập viên Ana Paula Pereira\n\nTại sao Metaplanet có thể bán Bitcoin để mua lại cổ phiếu của mình\n\nTin tức mới nhất được xuất bản vào ngày 4 tháng 12 năm 2026 Việc mua lại cổ phiếu chiết khấu có thể khiến Metaplanet có ít tiền hơn trong kho bạc nhưng lại có nhiều Bitcoin hơn trên mỗi cổ phiếu còn lại.\n\nMục tiêu 100.000 BTC của kho bạc Bitcoin Metaplanet đã không còn nữa. Việc mua lại có thể mang lại nhiều Bitcoin hơn cho mỗi cổ phiếu ngay cả khi các nhà đầu tư tiếp tục định giá cổ phiếu ở mức chiết khấu theo tỷ lệ tương tự.\n\nVào ngày 15 tháng 9, một cổ phiếu của kho bạc Bitcoin Empery Digital được giao dịch ở mức 2,88 USD so với giá trị tài sản ròng là 4,72 USD trên mỗi cổ phiếu. Công ty kho bạc Bitcoin của Mỹ vẫn giao dịch với mức chiết khấu 39% sau khi chi khoảng 150 triệu USD cho việc mua lại.\n\nMetaplanet của Nhật Bản đã giảm mục tiêu cuối năm là 100.000 BTC vào ngày 4 tháng 12 và tự đưa ra tùy chọn bán Bitcoin để mua lại cổ phiếu. Nếu mua số cổ phiếu đó đủ rẻ, nó có thể nắm giữ ít tiền hơn và vẫn để lại nhiều Bitcoin hơn trên mỗi cổ phiếu mà nhà đầu tư nắm giữ.\n\nGiả sử kho bạc nắm giữ 100 BTC, không có tài sản hoặc nợ phải trả nào khác và có 100 cổ phiếu mà mỗi giao dịch với giá tương đương 0,8 BTC. Việc bán 8 đồng xu để rút 10 cổ phiếu sẽ để lại 92 BTC trải đều trên 90 cổ phiếu, tăng thêm khoảng 2,2% Bitcoin trên mỗi cổ phiếu trước thuế và chi phí.\n\nLiên quan: Metaplanet giảm mục tiêu 100 nghìn Bitcoin, có thể bán khoảng 15% cổ phần\n\nĐến ngày 30 tháng 11, Metaplanet đã mua lại 108,7 triệu cổ phiếu bằng số tiền thu được từ đợt phát hành trái phiếu chuyển đổi. Chính sách mới của nó cho phép bán Bitcoin theo từng giai đoạn, với khoảng 15% lượng nắm giữ của nhóm kể từ ngày 4 tháng 12 làm hướng dẫn và không có thời gian biểu cố định.\n\nEmpery đã bán 60 BTC để tài trợ cho một đợt mua lại vào tháng 3 và đã mua lại 26,2 triệu cổ phiếu vào tháng 9. Với việc cổ phiếu vẫn đang giao dịch ở mức giá chiết khấu, hội đồng quản trị đã cân nhắc việc mua lại và thanh lý thêm trước khi quyết định đầu tư vào trung tâm dữ liệu AI.\n\nNhiều tháng sau khi bán uranium để mua lại cổ phiếu chiết khấu, Bánh Vàng có thể phát hành cổ phiếu mới theo giá trị tài sản ròng để mua thêm uranium. Điều gì đã khiến các nhà đầu tư quay trở lại với những điều khoản đó và liệu Metaplanet có thể đi theo con đường tương tự không?\n\nĐăng ký nhận bản tin Daybreak của Cointelegraph để đọc phân tích đầy đủ.\n\nTạp chí: ĐỘC QUYỀN: Cách THORChain mở lại giao dịch Ether sau vụ hack Bybit 1,5 tỷ USD\n\nCointelegraph cam kết cung cấp báo chí độc lập, chất lượng cao trong các ngành công nghiệp tiền điện tử, blockchain, AI và fintech.\n\nTất cả tin tức, bài đánh giá và phân tích đều được sản xuất với sự độc lập và chính trực hoàn toàn về mặt báo chí. Để biết thêm chi tiết về các tiêu chuẩn và quy trình của chúng tôi, vui lòng đọc Chính sách biên tập của chúng tôi.",
-      "source": "Cointelegraph",
-      "sourceUrl": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-04T22:46:06.000Z",
-      "coins": [
-        "BTC",
-        "ETH",
-        "XRP",
-        "BNB"
-      ],
-      "featuredImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg",
-      "brandCard": "/images/posts/tai-sao-metaplanet-co-the-ban-bitcoin-e-mua-lai-co-phieu-cua-minh-433578-card.svg",
-      "coverRemote": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 640.7631108888888
-    },
-    {
-      "id": "17ffe7fec0c0c540",
-      "slug": "metaplanet-co-the-ban-15-so-bitcoin-cua-minh-khi-chien-luoc-kho-bac-thay-oi-17ffe7",
-      "title": "Metaplanet May Sell 15% of Its Bitcoin Stash as Treasury Strategy Shifts",
-      "titleVi": "Metaplanet có thể bán 15% số Bitcoin của mình khi chiến lược kho bạc thay đổi",
-      "summary": "Metaplanet, the world’s second-largest Bitcoin treasury firm, has revised its capital allocation policy to allow the sale of part of its BTC holdings. It cited the need for greater financial flexibility amid volatile market conditions.",
-      "summaryVi": "Metaplanet, công ty kho bạc Bitcoin lớn thứ hai thế giới, đã sửa đổi chính sách phân bổ vốn của mình để cho phép bán một phần nắm giữ BTC của mình. Nó trích dẫn sự cần thiết phải linh hoạt hơn về tài chính trong bối cảnh thị trường đầy biến động.",
-      "content": "Metaplanet, the world’s second-largest Bitcoin treasury firm, has revised its capital allocation policy to allow the sale of part of its BTC holdings. It cited the need for greater financial flexibility amid volatile market conditions.\n\nThe Japanese company said its board had approved changes to the policy, originally established on October 28, 2025. The revision explicitly allows the company to sell a portion of its Bitcoin reserves and use the proceeds according to its capital allocation principles.\n\nIn its disclosure, Metaplanet said sharp BTC price movements have made access to liquidity increasingly important. The company wants greater flexibility to pursue measures which aim to improve its medium- and long-term enterprise value, regardless of market conditions.\n\nThe revised policy also allows Bitcoin sales to fund share buybacks when the company’s market net asset value (mNAV) falls below 1.0x. Metaplanet said such buybacks could help maximize BTC Yield, which measures the growth in BTC holdings per share. Despite opening the door to selling its reserves, the company said its long-term Bitcoin accumulation strategy remains unchanged.\n\nHowever, it has withdrawn its target of holding 100,000 BTC, which is almost 1% of Bitcoin’s maximum supply, by the end of 2026. It has also removed the December 2027 deadline for reaching its longer-term target of 210,000 BTC. While Metaplanet maintains the ambition, it has not provided a revised timeline. The policy change does indicate a greater emphasis on liquidity and capital flexibility alongside its Bitcoin accumulation strategy.\n\nAs of September 30, Metaplanet held 44,000 BTC. Its shares, meanwhile, took a sharp hit on Friday after losing 20 yen to close at 140 yen. The stock fell 12.5% during the session. Bitcoin, on the other hand, briefly retreated to $50,000 before a modest recovery as a result of mounting AI-quantum concerns.\n\nMetaplanet had previously sold Bitcoin. In the third quarter, the Tokyo-listed treasury firm offloaded 10,000 units, and the proceeds were temporarily held in cash.\n\nIt subsequently bought 11,000 to demonstrate to prospective lenders and credit rating agencies that it could convert its holdings into cash.\n\nChayanika has been working as a financial journalist for seven years. A graduate in Political Science and Journalism, her interest lies in regulatory implications with a focus on technological evolution in the crypto realm.\n\ntwitter telegram youtube facebook instagram tiktok\n\nSHOULD YOU BUY BITCOIN RIGHT NOW? MOST PEOPLE MISS THIS\n\nBITCOIN BOUNCES AFTER THE CRASH: WHY ALL EYES ARE ON WEDNESDAY?\n\nTHIS WEEK COULD BRING ANOTHER CRASH (TUESDAY IS CRITICAL!)\n\nEssential Privacy and Security Tools for Crypto Investors\n\nSelf-Custody Has Won the Argument, Now It Has to Work: Trust Wallet CEO (Interview)\n\nBest Exchanges to Trade Oil With Crypto in 2026: The Complete Guide\n\nStablecoins Are Becoming a Fight Over the Future of Digital Money: Interview With BitGo COO Jody Mettler\n\nOne daily email can change your crypto life. Sign-up FREE to receive the CryptoPotato newsletter.\n\nwe never send spam. Un\n\ntwitter telegram youtube facebook instagram tiktok\n\nDisclaimer Information found on CryptoPotato is those of writers quoted. It does not represent the opinions of CryptoPotato on whether to buy, sell, or hold any investments. You are advised to conduct your own research before making any investment decisions. Use provided information at your own risk. Full disclaimer",
-      "contentVi": "Metaplanet, công ty kho bạc Bitcoin lớn thứ hai thế giới, đã sửa đổi chính sách phân bổ vốn của mình để cho phép bán một phần nắm giữ BTC của mình. Nó trích dẫn sự cần thiết phải linh hoạt hơn về tài chính trong bối cảnh thị trường đầy biến động.\n\nCông ty Nhật Bản cho biết hội đồng quản trị của họ đã phê duyệt những thay đổi đối với chính sách, ban đầu được thiết lập vào ngày 28 tháng 10 năm 2025. Bản sửa đổi rõ ràng cho phép công ty bán một phần dự trữ Bitcoin của mình và sử dụng số tiền thu được theo nguyên tắc phân bổ vốn của mình.\n\nTrong tiết lộ của mình, Metaplanet cho biết biến động giá BTC mạnh mẽ đã khiến việc tiếp cận thanh khoản ngày càng trở nên quan trọng. Công ty muốn linh hoạt hơn trong việc theo đuổi các biện pháp nhằm cải thiện giá trị doanh nghiệp trung và dài hạn, bất kể điều kiện thị trường.\n\nChính sách sửa đổi cũng cho phép doanh số bán Bitcoin để tài trợ cho việc mua lại cổ phiếu khi giá trị tài sản ròng trên thị trường (mNAV) của công ty giảm xuống dưới 1,0 lần. Metaplanet cho biết việc mua lại như vậy có thể giúp tối đa hóa Lợi nhuận BTC, thước đo mức tăng trưởng nắm giữ BTC trên mỗi cổ phiếu. Mặc dù đã mở cửa bán dự trữ của mình nhưng công ty cho biết chiến lược tích lũy Bitcoin dài hạn của họ vẫn không thay đổi.\n\nTuy nhiên, nó đã rút lại mục tiêu nắm giữ 100.000 BTC, gần 1% nguồn cung tối đa của Bitcoin, vào cuối năm 2026. Nó cũng đã loại bỏ thời hạn tháng 12 năm 2027 để đạt được mục tiêu dài hạn hơn là 210.000 BTC. Mặc dù Metaplanet vẫn duy trì tham vọng nhưng nó chưa đưa ra mốc thời gian sửa đổi. Sự thay đổi chính sách cho thấy sự chú trọng nhiều hơn đến tính thanh khoản và tính linh hoạt của vốn cùng với chiến lược tích lũy Bitcoin.\n\nTính đến ngày 30 tháng 9, Metaplanet đã nắm giữ 44.000 BTC. Trong khi đó, cổ phiếu của nó đã giảm mạnh vào thứ Sáu sau khi mất 20 yên và đóng cửa ở mức 140 yên. Cổ phiếu đã giảm 12,5% trong phiên. Mặt khác, Bitcoin đã nhanh chóng giảm xuống mức 50.000 USD trước khi phục hồi khiêm tốn do lo ngại về lượng tử AI ngày càng tăng.\n\nMetaplanet trước đây đã bán Bitcoin. Trong quý 3, công ty ngân quỹ niêm yết ở Tokyo đã bán 10.000 đơn vị và số tiền thu được tạm thời được giữ bằng tiền mặt.\n\nSau đó, họ mua 11.000 cổ phiếu để chứng minh cho những người cho vay tiềm năng và các cơ quan xếp hạng tín dụng rằng họ có thể chuyển số cổ phiếu nắm giữ thành tiền mặt.\n\nChayanika đã làm phóng viên tài chính được bảy năm. Tốt nghiệp ngành Khoa học Chính trị và Báo chí, mối quan tâm của cô nằm ở ý nghĩa pháp lý với trọng tâm là sự phát triển công nghệ trong lĩnh vực tiền điện tử.\n\ntwitter telegram youtube facebook instagram tiktok\n\nBẠN CÓ NÊN MUA BITCOIN NGAY BÂY GIỜ KHÔNG? HẦU HẾT MỌI NGƯỜI BỎ LỠ ĐIỀU NÀY\n\nBITCOIN TRỞ LẠI SAU KHI SỰ CỐ: TẠI SAO MỌI CON MẮT ĐANG VÀO NGÀY THỨ TƯ?\n\nTUẦN NÀY CÓ THỂ MANG LẠI SỰ TAI NẠN KHÁC (THỨ BA LÀ TUYỆT VỜI!)\n\nCác công cụ bảo mật và quyền riêng tư cần thiết dành cho nhà đầu tư tiền điện tử\n\nQuyền tự quản lý đã thắng trong cuộc tranh luận, giờ nó phải phát huy tác dụng: Giám đốc điều hành Ví Trust (Phỏng vấn)\n\nCác sàn giao dịch dầu tốt nhất bằng tiền điện tử vào năm 2026: Hướng dẫn đầy đủ\n\nStablecoin đang trở thành cuộc chiến vì tương lai của tiền kỹ thuật số: Phỏng vấn COO Jody Mettler của BitGo\n\nMột email hàng ngày có thể thay đổi cuộc sống tiền điện tử của bạn. Đăng ký MIỄN PHÍ để nhận bản tin CryptoPotato.\n\nchúng tôi không bao giờ gửi thư rác. Un\n\ntwitter telegram youtube facebook instagram tiktokTuyên bố miễn trừ trách nhiệm Thông tin tìm thấy trên CryptoPotato là thông tin của các tác giả được trích dẫn. Nó không đại diện cho quan điểm của CryptoPotato về việc nên mua, bán hay nắm giữ bất kỳ khoản đầu tư nào. Bạn nên tiến hành nghiên cứu của riêng mình trước khi đưa ra bất kỳ quyết định đầu tư nào. Sử dụng thông tin được cung cấp có nguy cơ của riêng bạn. Tuyên bố từ chối trách nhiệm đầy đủ",
-      "source": "CryptoPotato",
-      "sourceUrl": "https://cryptopotato.com/metaplanet-may-sell-15-of-its-bitcoin-stash-as-treasury-strategy-shifts/",
-      "publishedAt": "2026-12-04T22:38:17.000Z",
-      "coins": [
-        "BTC"
-      ],
-      "featuredImage": "https://cryptopotato.com/wp-content/uploads/2025/04/metaplanet.jpg",
-      "brandCard": "/images/posts/metaplanet-co-the-ban-15-so-bitcoin-cua-minh-khi-chien-luoc-kho-bac-thay-oi-17ffe7-card.svg",
-      "coverRemote": "https://cryptopotato.com/wp-content/uploads/2025/04/metaplanet.jpg",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 634.2394220833334
-    },
-    {
-      "id": "c4d1c3235ce14e38",
-      "slug": "trump-media-co-the-nhan-uoc-phan-hoi-khi-bitcoin-vi-pham-muc-thanh-ly-khoan-vay--c4d1c3",
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "titleVi": "Trump Media có thể nhận được phản hồi khi Bitcoin vi phạm mức thanh lý khoản vay ước tính",
-      "summary": "Predict · Crypto What price will Bitcoin hit in December? +21 more outcomes +20 more outcomes View market Markets via Jupiter. Odds are not certainty. $2.6M volume Jan 1 Closes: Jan 1, 2027, 05:00 UTC Closes: Jan 1, 2027, 05:00 UTC",
-      "summaryVi": "Dự đoán · Tiền điện tử Bitcoin sẽ đạt mức giá nào trong tháng 12? +21 kết quả khác +20 kết quả khác Xem Thị trường thị trường thông qua Sao Mộc. Tỷ lệ cược không chắc chắn.",
-      "content": "Predict · Crypto What price will Bitcoin hit in December?\n\n+21 more outcomes +20 more outcomes View market Markets via Jupiter. Odds are not certainty.\n\n$2.6M volume Jan 1 Closes: Jan 1, 2027, 05:00 UTC Closes: Jan 1, 2027, 05:00 UTC",
-      "contentVi": "Dự đoán · Tiền điện tử Bitcoin sẽ đạt mức giá nào trong tháng 12?\n\n+21 kết quả khác +20 kết quả khác Xem Thị trường thị trường thông qua Sao Mộc. Tỷ lệ cược không chắc chắn.\n\nKhối lượng 2,6 triệu USD vào ngày 1 tháng 1 Đóng cửa: ngày 1 tháng 1 năm 2027, 05:00 UTC Đóng cửa: ngày 1 tháng 1 năm 2027, 05:00 UTC",
-      "source": "Decrypt",
-      "sourceUrl": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-      "publishedAt": "2026-12-04T22:06:02.000Z",
-      "coins": [
-        "BTC"
-      ],
-      "featuredImage": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/trump-decrypt-style-01-gID_7.png@png",
-      "brandCard": "/images/posts/trump-media-co-the-nhan-uoc-phan-hoi-khi-bitcoin-vi-pham-muc-thanh-ly-khoan-vay--c4d1c3-card.svg",
-      "coverRemote": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/trump-decrypt-style-01-gID_7.png@png",
-      "imageSource": "og",
-      "tags": [
-        "moi",
-        "hot"
-      ],
-      "lang": "en",
-      "score": 628.7945401388888
     }
   ],
   "sources": [
